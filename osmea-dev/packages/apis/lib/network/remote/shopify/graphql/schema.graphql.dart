@@ -1,0 +1,2175 @@
+class Input$ProductInput {
+  factory Input$ProductInput({
+    required String title,
+    String? description,
+    String? handle,
+    String? vendor,
+    String? productType,
+    List<String>? tags,
+  }) =>
+      Input$ProductInput._({
+        r'title': title,
+        if (description != null) r'description': description,
+        if (handle != null) r'handle': handle,
+        if (vendor != null) r'vendor': vendor,
+        if (productType != null) r'productType': productType,
+        if (tags != null) r'tags': tags,
+      });
+
+  Input$ProductInput._(this._$data);
+
+  factory Input$ProductInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    final l$title = data['title'];
+    result$data['title'] = (l$title as String);
+    if (data.containsKey('description')) {
+      final l$description = data['description'];
+      result$data['description'] = (l$description as String?);
+    }
+    if (data.containsKey('handle')) {
+      final l$handle = data['handle'];
+      result$data['handle'] = (l$handle as String?);
+    }
+    if (data.containsKey('vendor')) {
+      final l$vendor = data['vendor'];
+      result$data['vendor'] = (l$vendor as String?);
+    }
+    if (data.containsKey('productType')) {
+      final l$productType = data['productType'];
+      result$data['productType'] = (l$productType as String?);
+    }
+    if (data.containsKey('tags')) {
+      final l$tags = data['tags'];
+      result$data['tags'] =
+          (l$tags as List<dynamic>?)?.map((e) => (e as String)).toList();
+    }
+    return Input$ProductInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String get title => (_$data['title'] as String);
+
+  String? get description => (_$data['description'] as String?);
+
+  String? get handle => (_$data['handle'] as String?);
+
+  String? get vendor => (_$data['vendor'] as String?);
+
+  String? get productType => (_$data['productType'] as String?);
+
+  List<String>? get tags => (_$data['tags'] as List<String>?);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    final l$title = title;
+    result$data['title'] = l$title;
+    if (_$data.containsKey('description')) {
+      final l$description = description;
+      result$data['description'] = l$description;
+    }
+    if (_$data.containsKey('handle')) {
+      final l$handle = handle;
+      result$data['handle'] = l$handle;
+    }
+    if (_$data.containsKey('vendor')) {
+      final l$vendor = vendor;
+      result$data['vendor'] = l$vendor;
+    }
+    if (_$data.containsKey('productType')) {
+      final l$productType = productType;
+      result$data['productType'] = l$productType;
+    }
+    if (_$data.containsKey('tags')) {
+      final l$tags = tags;
+      result$data['tags'] = l$tags?.map((e) => e).toList();
+    }
+    return result$data;
+  }
+
+  CopyWith$Input$ProductInput<Input$ProductInput> get copyWith =>
+      CopyWith$Input$ProductInput(
+        this,
+        (i) => i,
+      );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$ProductInput || runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$title = title;
+    final lOther$title = other.title;
+    if (l$title != lOther$title) {
+      return false;
+    }
+    final l$description = description;
+    final lOther$description = other.description;
+    if (_$data.containsKey('description') !=
+        other._$data.containsKey('description')) {
+      return false;
+    }
+    if (l$description != lOther$description) {
+      return false;
+    }
+    final l$handle = handle;
+    final lOther$handle = other.handle;
+    if (_$data.containsKey('handle') != other._$data.containsKey('handle')) {
+      return false;
+    }
+    if (l$handle != lOther$handle) {
+      return false;
+    }
+    final l$vendor = vendor;
+    final lOther$vendor = other.vendor;
+    if (_$data.containsKey('vendor') != other._$data.containsKey('vendor')) {
+      return false;
+    }
+    if (l$vendor != lOther$vendor) {
+      return false;
+    }
+    final l$productType = productType;
+    final lOther$productType = other.productType;
+    if (_$data.containsKey('productType') !=
+        other._$data.containsKey('productType')) {
+      return false;
+    }
+    if (l$productType != lOther$productType) {
+      return false;
+    }
+    final l$tags = tags;
+    final lOther$tags = other.tags;
+    if (_$data.containsKey('tags') != other._$data.containsKey('tags')) {
+      return false;
+    }
+    if (l$tags != null && lOther$tags != null) {
+      if (l$tags.length != lOther$tags.length) {
+        return false;
+      }
+      for (int i = 0; i < l$tags.length; i++) {
+        final l$tags$entry = l$tags[i];
+        final lOther$tags$entry = lOther$tags[i];
+        if (l$tags$entry != lOther$tags$entry) {
+          return false;
+        }
+      }
+    } else if (l$tags != lOther$tags) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$title = title;
+    final l$description = description;
+    final l$handle = handle;
+    final l$vendor = vendor;
+    final l$productType = productType;
+    final l$tags = tags;
+    return Object.hashAll([
+      l$title,
+      _$data.containsKey('description') ? l$description : const {},
+      _$data.containsKey('handle') ? l$handle : const {},
+      _$data.containsKey('vendor') ? l$vendor : const {},
+      _$data.containsKey('productType') ? l$productType : const {},
+      _$data.containsKey('tags')
+          ? l$tags == null
+              ? null
+              : Object.hashAll(l$tags.map((v) => v))
+          : const {},
+    ]);
+  }
+}
+
+abstract class CopyWith$Input$ProductInput<TRes> {
+  factory CopyWith$Input$ProductInput(
+    Input$ProductInput instance,
+    TRes Function(Input$ProductInput) then,
+  ) = _CopyWithImpl$Input$ProductInput;
+
+  factory CopyWith$Input$ProductInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$ProductInput;
+
+  TRes call({
+    String? title,
+    String? description,
+    String? handle,
+    String? vendor,
+    String? productType,
+    List<String>? tags,
+  });
+}
+
+class _CopyWithImpl$Input$ProductInput<TRes>
+    implements CopyWith$Input$ProductInput<TRes> {
+  _CopyWithImpl$Input$ProductInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$ProductInput _instance;
+
+  final TRes Function(Input$ProductInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({
+    Object? title = _undefined,
+    Object? description = _undefined,
+    Object? handle = _undefined,
+    Object? vendor = _undefined,
+    Object? productType = _undefined,
+    Object? tags = _undefined,
+  }) =>
+      _then(Input$ProductInput._({
+        ..._instance._$data,
+        if (title != _undefined && title != null) 'title': (title as String),
+        if (description != _undefined) 'description': (description as String?),
+        if (handle != _undefined) 'handle': (handle as String?),
+        if (vendor != _undefined) 'vendor': (vendor as String?),
+        if (productType != _undefined) 'productType': (productType as String?),
+        if (tags != _undefined) 'tags': (tags as List<String>?),
+      }));
+}
+
+class _CopyWithStubImpl$Input$ProductInput<TRes>
+    implements CopyWith$Input$ProductInput<TRes> {
+  _CopyWithStubImpl$Input$ProductInput(this._res);
+
+  TRes _res;
+
+  call({
+    String? title,
+    String? description,
+    String? handle,
+    String? vendor,
+    String? productType,
+    List<String>? tags,
+  }) =>
+      _res;
+}
+
+class Input$ProductUpdateInput {
+  factory Input$ProductUpdateInput({
+    required String id,
+    String? title,
+    String? description,
+    String? handle,
+    String? vendor,
+    String? productType,
+    List<String>? tags,
+  }) =>
+      Input$ProductUpdateInput._({
+        r'id': id,
+        if (title != null) r'title': title,
+        if (description != null) r'description': description,
+        if (handle != null) r'handle': handle,
+        if (vendor != null) r'vendor': vendor,
+        if (productType != null) r'productType': productType,
+        if (tags != null) r'tags': tags,
+      });
+
+  Input$ProductUpdateInput._(this._$data);
+
+  factory Input$ProductUpdateInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    final l$id = data['id'];
+    result$data['id'] = (l$id as String);
+    if (data.containsKey('title')) {
+      final l$title = data['title'];
+      result$data['title'] = (l$title as String?);
+    }
+    if (data.containsKey('description')) {
+      final l$description = data['description'];
+      result$data['description'] = (l$description as String?);
+    }
+    if (data.containsKey('handle')) {
+      final l$handle = data['handle'];
+      result$data['handle'] = (l$handle as String?);
+    }
+    if (data.containsKey('vendor')) {
+      final l$vendor = data['vendor'];
+      result$data['vendor'] = (l$vendor as String?);
+    }
+    if (data.containsKey('productType')) {
+      final l$productType = data['productType'];
+      result$data['productType'] = (l$productType as String?);
+    }
+    if (data.containsKey('tags')) {
+      final l$tags = data['tags'];
+      result$data['tags'] =
+          (l$tags as List<dynamic>?)?.map((e) => (e as String)).toList();
+    }
+    return Input$ProductUpdateInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String get id => (_$data['id'] as String);
+
+  String? get title => (_$data['title'] as String?);
+
+  String? get description => (_$data['description'] as String?);
+
+  String? get handle => (_$data['handle'] as String?);
+
+  String? get vendor => (_$data['vendor'] as String?);
+
+  String? get productType => (_$data['productType'] as String?);
+
+  List<String>? get tags => (_$data['tags'] as List<String>?);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    final l$id = id;
+    result$data['id'] = l$id;
+    if (_$data.containsKey('title')) {
+      final l$title = title;
+      result$data['title'] = l$title;
+    }
+    if (_$data.containsKey('description')) {
+      final l$description = description;
+      result$data['description'] = l$description;
+    }
+    if (_$data.containsKey('handle')) {
+      final l$handle = handle;
+      result$data['handle'] = l$handle;
+    }
+    if (_$data.containsKey('vendor')) {
+      final l$vendor = vendor;
+      result$data['vendor'] = l$vendor;
+    }
+    if (_$data.containsKey('productType')) {
+      final l$productType = productType;
+      result$data['productType'] = l$productType;
+    }
+    if (_$data.containsKey('tags')) {
+      final l$tags = tags;
+      result$data['tags'] = l$tags?.map((e) => e).toList();
+    }
+    return result$data;
+  }
+
+  CopyWith$Input$ProductUpdateInput<Input$ProductUpdateInput> get copyWith =>
+      CopyWith$Input$ProductUpdateInput(
+        this,
+        (i) => i,
+      );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$ProductUpdateInput ||
+        runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$id = id;
+    final lOther$id = other.id;
+    if (l$id != lOther$id) {
+      return false;
+    }
+    final l$title = title;
+    final lOther$title = other.title;
+    if (_$data.containsKey('title') != other._$data.containsKey('title')) {
+      return false;
+    }
+    if (l$title != lOther$title) {
+      return false;
+    }
+    final l$description = description;
+    final lOther$description = other.description;
+    if (_$data.containsKey('description') !=
+        other._$data.containsKey('description')) {
+      return false;
+    }
+    if (l$description != lOther$description) {
+      return false;
+    }
+    final l$handle = handle;
+    final lOther$handle = other.handle;
+    if (_$data.containsKey('handle') != other._$data.containsKey('handle')) {
+      return false;
+    }
+    if (l$handle != lOther$handle) {
+      return false;
+    }
+    final l$vendor = vendor;
+    final lOther$vendor = other.vendor;
+    if (_$data.containsKey('vendor') != other._$data.containsKey('vendor')) {
+      return false;
+    }
+    if (l$vendor != lOther$vendor) {
+      return false;
+    }
+    final l$productType = productType;
+    final lOther$productType = other.productType;
+    if (_$data.containsKey('productType') !=
+        other._$data.containsKey('productType')) {
+      return false;
+    }
+    if (l$productType != lOther$productType) {
+      return false;
+    }
+    final l$tags = tags;
+    final lOther$tags = other.tags;
+    if (_$data.containsKey('tags') != other._$data.containsKey('tags')) {
+      return false;
+    }
+    if (l$tags != null && lOther$tags != null) {
+      if (l$tags.length != lOther$tags.length) {
+        return false;
+      }
+      for (int i = 0; i < l$tags.length; i++) {
+        final l$tags$entry = l$tags[i];
+        final lOther$tags$entry = lOther$tags[i];
+        if (l$tags$entry != lOther$tags$entry) {
+          return false;
+        }
+      }
+    } else if (l$tags != lOther$tags) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$id = id;
+    final l$title = title;
+    final l$description = description;
+    final l$handle = handle;
+    final l$vendor = vendor;
+    final l$productType = productType;
+    final l$tags = tags;
+    return Object.hashAll([
+      l$id,
+      _$data.containsKey('title') ? l$title : const {},
+      _$data.containsKey('description') ? l$description : const {},
+      _$data.containsKey('handle') ? l$handle : const {},
+      _$data.containsKey('vendor') ? l$vendor : const {},
+      _$data.containsKey('productType') ? l$productType : const {},
+      _$data.containsKey('tags')
+          ? l$tags == null
+              ? null
+              : Object.hashAll(l$tags.map((v) => v))
+          : const {},
+    ]);
+  }
+}
+
+abstract class CopyWith$Input$ProductUpdateInput<TRes> {
+  factory CopyWith$Input$ProductUpdateInput(
+    Input$ProductUpdateInput instance,
+    TRes Function(Input$ProductUpdateInput) then,
+  ) = _CopyWithImpl$Input$ProductUpdateInput;
+
+  factory CopyWith$Input$ProductUpdateInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$ProductUpdateInput;
+
+  TRes call({
+    String? id,
+    String? title,
+    String? description,
+    String? handle,
+    String? vendor,
+    String? productType,
+    List<String>? tags,
+  });
+}
+
+class _CopyWithImpl$Input$ProductUpdateInput<TRes>
+    implements CopyWith$Input$ProductUpdateInput<TRes> {
+  _CopyWithImpl$Input$ProductUpdateInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$ProductUpdateInput _instance;
+
+  final TRes Function(Input$ProductUpdateInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({
+    Object? id = _undefined,
+    Object? title = _undefined,
+    Object? description = _undefined,
+    Object? handle = _undefined,
+    Object? vendor = _undefined,
+    Object? productType = _undefined,
+    Object? tags = _undefined,
+  }) =>
+      _then(Input$ProductUpdateInput._({
+        ..._instance._$data,
+        if (id != _undefined && id != null) 'id': (id as String),
+        if (title != _undefined) 'title': (title as String?),
+        if (description != _undefined) 'description': (description as String?),
+        if (handle != _undefined) 'handle': (handle as String?),
+        if (vendor != _undefined) 'vendor': (vendor as String?),
+        if (productType != _undefined) 'productType': (productType as String?),
+        if (tags != _undefined) 'tags': (tags as List<String>?),
+      }));
+}
+
+class _CopyWithStubImpl$Input$ProductUpdateInput<TRes>
+    implements CopyWith$Input$ProductUpdateInput<TRes> {
+  _CopyWithStubImpl$Input$ProductUpdateInput(this._res);
+
+  TRes _res;
+
+  call({
+    String? id,
+    String? title,
+    String? description,
+    String? handle,
+    String? vendor,
+    String? productType,
+    List<String>? tags,
+  }) =>
+      _res;
+}
+
+class Input$ProductDeleteInput {
+  factory Input$ProductDeleteInput({required String id}) =>
+      Input$ProductDeleteInput._({
+        r'id': id,
+      });
+
+  Input$ProductDeleteInput._(this._$data);
+
+  factory Input$ProductDeleteInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    final l$id = data['id'];
+    result$data['id'] = (l$id as String);
+    return Input$ProductDeleteInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String get id => (_$data['id'] as String);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    final l$id = id;
+    result$data['id'] = l$id;
+    return result$data;
+  }
+
+  CopyWith$Input$ProductDeleteInput<Input$ProductDeleteInput> get copyWith =>
+      CopyWith$Input$ProductDeleteInput(
+        this,
+        (i) => i,
+      );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$ProductDeleteInput ||
+        runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$id = id;
+    final lOther$id = other.id;
+    if (l$id != lOther$id) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$id = id;
+    return Object.hashAll([l$id]);
+  }
+}
+
+abstract class CopyWith$Input$ProductDeleteInput<TRes> {
+  factory CopyWith$Input$ProductDeleteInput(
+    Input$ProductDeleteInput instance,
+    TRes Function(Input$ProductDeleteInput) then,
+  ) = _CopyWithImpl$Input$ProductDeleteInput;
+
+  factory CopyWith$Input$ProductDeleteInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$ProductDeleteInput;
+
+  TRes call({String? id});
+}
+
+class _CopyWithImpl$Input$ProductDeleteInput<TRes>
+    implements CopyWith$Input$ProductDeleteInput<TRes> {
+  _CopyWithImpl$Input$ProductDeleteInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$ProductDeleteInput _instance;
+
+  final TRes Function(Input$ProductDeleteInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({Object? id = _undefined}) => _then(Input$ProductDeleteInput._({
+        ..._instance._$data,
+        if (id != _undefined && id != null) 'id': (id as String),
+      }));
+}
+
+class _CopyWithStubImpl$Input$ProductDeleteInput<TRes>
+    implements CopyWith$Input$ProductDeleteInput<TRes> {
+  _CopyWithStubImpl$Input$ProductDeleteInput(this._res);
+
+  TRes _res;
+
+  call({String? id}) => _res;
+}
+
+class Input$CustomerInput {
+  factory Input$CustomerInput({
+    String? firstName,
+    String? lastName,
+    String? email,
+    String? phone,
+  }) =>
+      Input$CustomerInput._({
+        if (firstName != null) r'firstName': firstName,
+        if (lastName != null) r'lastName': lastName,
+        if (email != null) r'email': email,
+        if (phone != null) r'phone': phone,
+      });
+
+  Input$CustomerInput._(this._$data);
+
+  factory Input$CustomerInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    if (data.containsKey('firstName')) {
+      final l$firstName = data['firstName'];
+      result$data['firstName'] = (l$firstName as String?);
+    }
+    if (data.containsKey('lastName')) {
+      final l$lastName = data['lastName'];
+      result$data['lastName'] = (l$lastName as String?);
+    }
+    if (data.containsKey('email')) {
+      final l$email = data['email'];
+      result$data['email'] = (l$email as String?);
+    }
+    if (data.containsKey('phone')) {
+      final l$phone = data['phone'];
+      result$data['phone'] = (l$phone as String?);
+    }
+    return Input$CustomerInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String? get firstName => (_$data['firstName'] as String?);
+
+  String? get lastName => (_$data['lastName'] as String?);
+
+  String? get email => (_$data['email'] as String?);
+
+  String? get phone => (_$data['phone'] as String?);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    if (_$data.containsKey('firstName')) {
+      final l$firstName = firstName;
+      result$data['firstName'] = l$firstName;
+    }
+    if (_$data.containsKey('lastName')) {
+      final l$lastName = lastName;
+      result$data['lastName'] = l$lastName;
+    }
+    if (_$data.containsKey('email')) {
+      final l$email = email;
+      result$data['email'] = l$email;
+    }
+    if (_$data.containsKey('phone')) {
+      final l$phone = phone;
+      result$data['phone'] = l$phone;
+    }
+    return result$data;
+  }
+
+  CopyWith$Input$CustomerInput<Input$CustomerInput> get copyWith =>
+      CopyWith$Input$CustomerInput(
+        this,
+        (i) => i,
+      );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$CustomerInput || runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$firstName = firstName;
+    final lOther$firstName = other.firstName;
+    if (_$data.containsKey('firstName') !=
+        other._$data.containsKey('firstName')) {
+      return false;
+    }
+    if (l$firstName != lOther$firstName) {
+      return false;
+    }
+    final l$lastName = lastName;
+    final lOther$lastName = other.lastName;
+    if (_$data.containsKey('lastName') !=
+        other._$data.containsKey('lastName')) {
+      return false;
+    }
+    if (l$lastName != lOther$lastName) {
+      return false;
+    }
+    final l$email = email;
+    final lOther$email = other.email;
+    if (_$data.containsKey('email') != other._$data.containsKey('email')) {
+      return false;
+    }
+    if (l$email != lOther$email) {
+      return false;
+    }
+    final l$phone = phone;
+    final lOther$phone = other.phone;
+    if (_$data.containsKey('phone') != other._$data.containsKey('phone')) {
+      return false;
+    }
+    if (l$phone != lOther$phone) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$firstName = firstName;
+    final l$lastName = lastName;
+    final l$email = email;
+    final l$phone = phone;
+    return Object.hashAll([
+      _$data.containsKey('firstName') ? l$firstName : const {},
+      _$data.containsKey('lastName') ? l$lastName : const {},
+      _$data.containsKey('email') ? l$email : const {},
+      _$data.containsKey('phone') ? l$phone : const {},
+    ]);
+  }
+}
+
+abstract class CopyWith$Input$CustomerInput<TRes> {
+  factory CopyWith$Input$CustomerInput(
+    Input$CustomerInput instance,
+    TRes Function(Input$CustomerInput) then,
+  ) = _CopyWithImpl$Input$CustomerInput;
+
+  factory CopyWith$Input$CustomerInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$CustomerInput;
+
+  TRes call({
+    String? firstName,
+    String? lastName,
+    String? email,
+    String? phone,
+  });
+}
+
+class _CopyWithImpl$Input$CustomerInput<TRes>
+    implements CopyWith$Input$CustomerInput<TRes> {
+  _CopyWithImpl$Input$CustomerInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$CustomerInput _instance;
+
+  final TRes Function(Input$CustomerInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({
+    Object? firstName = _undefined,
+    Object? lastName = _undefined,
+    Object? email = _undefined,
+    Object? phone = _undefined,
+  }) =>
+      _then(Input$CustomerInput._({
+        ..._instance._$data,
+        if (firstName != _undefined) 'firstName': (firstName as String?),
+        if (lastName != _undefined) 'lastName': (lastName as String?),
+        if (email != _undefined) 'email': (email as String?),
+        if (phone != _undefined) 'phone': (phone as String?),
+      }));
+}
+
+class _CopyWithStubImpl$Input$CustomerInput<TRes>
+    implements CopyWith$Input$CustomerInput<TRes> {
+  _CopyWithStubImpl$Input$CustomerInput(this._res);
+
+  TRes _res;
+
+  call({
+    String? firstName,
+    String? lastName,
+    String? email,
+    String? phone,
+  }) =>
+      _res;
+}
+
+class Input$CustomerUpdateInput {
+  factory Input$CustomerUpdateInput({
+    required String id,
+    String? firstName,
+    String? lastName,
+    String? email,
+    String? phone,
+  }) =>
+      Input$CustomerUpdateInput._({
+        r'id': id,
+        if (firstName != null) r'firstName': firstName,
+        if (lastName != null) r'lastName': lastName,
+        if (email != null) r'email': email,
+        if (phone != null) r'phone': phone,
+      });
+
+  Input$CustomerUpdateInput._(this._$data);
+
+  factory Input$CustomerUpdateInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    final l$id = data['id'];
+    result$data['id'] = (l$id as String);
+    if (data.containsKey('firstName')) {
+      final l$firstName = data['firstName'];
+      result$data['firstName'] = (l$firstName as String?);
+    }
+    if (data.containsKey('lastName')) {
+      final l$lastName = data['lastName'];
+      result$data['lastName'] = (l$lastName as String?);
+    }
+    if (data.containsKey('email')) {
+      final l$email = data['email'];
+      result$data['email'] = (l$email as String?);
+    }
+    if (data.containsKey('phone')) {
+      final l$phone = data['phone'];
+      result$data['phone'] = (l$phone as String?);
+    }
+    return Input$CustomerUpdateInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String get id => (_$data['id'] as String);
+
+  String? get firstName => (_$data['firstName'] as String?);
+
+  String? get lastName => (_$data['lastName'] as String?);
+
+  String? get email => (_$data['email'] as String?);
+
+  String? get phone => (_$data['phone'] as String?);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    final l$id = id;
+    result$data['id'] = l$id;
+    if (_$data.containsKey('firstName')) {
+      final l$firstName = firstName;
+      result$data['firstName'] = l$firstName;
+    }
+    if (_$data.containsKey('lastName')) {
+      final l$lastName = lastName;
+      result$data['lastName'] = l$lastName;
+    }
+    if (_$data.containsKey('email')) {
+      final l$email = email;
+      result$data['email'] = l$email;
+    }
+    if (_$data.containsKey('phone')) {
+      final l$phone = phone;
+      result$data['phone'] = l$phone;
+    }
+    return result$data;
+  }
+
+  CopyWith$Input$CustomerUpdateInput<Input$CustomerUpdateInput> get copyWith =>
+      CopyWith$Input$CustomerUpdateInput(
+        this,
+        (i) => i,
+      );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$CustomerUpdateInput ||
+        runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$id = id;
+    final lOther$id = other.id;
+    if (l$id != lOther$id) {
+      return false;
+    }
+    final l$firstName = firstName;
+    final lOther$firstName = other.firstName;
+    if (_$data.containsKey('firstName') !=
+        other._$data.containsKey('firstName')) {
+      return false;
+    }
+    if (l$firstName != lOther$firstName) {
+      return false;
+    }
+    final l$lastName = lastName;
+    final lOther$lastName = other.lastName;
+    if (_$data.containsKey('lastName') !=
+        other._$data.containsKey('lastName')) {
+      return false;
+    }
+    if (l$lastName != lOther$lastName) {
+      return false;
+    }
+    final l$email = email;
+    final lOther$email = other.email;
+    if (_$data.containsKey('email') != other._$data.containsKey('email')) {
+      return false;
+    }
+    if (l$email != lOther$email) {
+      return false;
+    }
+    final l$phone = phone;
+    final lOther$phone = other.phone;
+    if (_$data.containsKey('phone') != other._$data.containsKey('phone')) {
+      return false;
+    }
+    if (l$phone != lOther$phone) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$id = id;
+    final l$firstName = firstName;
+    final l$lastName = lastName;
+    final l$email = email;
+    final l$phone = phone;
+    return Object.hashAll([
+      l$id,
+      _$data.containsKey('firstName') ? l$firstName : const {},
+      _$data.containsKey('lastName') ? l$lastName : const {},
+      _$data.containsKey('email') ? l$email : const {},
+      _$data.containsKey('phone') ? l$phone : const {},
+    ]);
+  }
+}
+
+abstract class CopyWith$Input$CustomerUpdateInput<TRes> {
+  factory CopyWith$Input$CustomerUpdateInput(
+    Input$CustomerUpdateInput instance,
+    TRes Function(Input$CustomerUpdateInput) then,
+  ) = _CopyWithImpl$Input$CustomerUpdateInput;
+
+  factory CopyWith$Input$CustomerUpdateInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$CustomerUpdateInput;
+
+  TRes call({
+    String? id,
+    String? firstName,
+    String? lastName,
+    String? email,
+    String? phone,
+  });
+}
+
+class _CopyWithImpl$Input$CustomerUpdateInput<TRes>
+    implements CopyWith$Input$CustomerUpdateInput<TRes> {
+  _CopyWithImpl$Input$CustomerUpdateInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$CustomerUpdateInput _instance;
+
+  final TRes Function(Input$CustomerUpdateInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({
+    Object? id = _undefined,
+    Object? firstName = _undefined,
+    Object? lastName = _undefined,
+    Object? email = _undefined,
+    Object? phone = _undefined,
+  }) =>
+      _then(Input$CustomerUpdateInput._({
+        ..._instance._$data,
+        if (id != _undefined && id != null) 'id': (id as String),
+        if (firstName != _undefined) 'firstName': (firstName as String?),
+        if (lastName != _undefined) 'lastName': (lastName as String?),
+        if (email != _undefined) 'email': (email as String?),
+        if (phone != _undefined) 'phone': (phone as String?),
+      }));
+}
+
+class _CopyWithStubImpl$Input$CustomerUpdateInput<TRes>
+    implements CopyWith$Input$CustomerUpdateInput<TRes> {
+  _CopyWithStubImpl$Input$CustomerUpdateInput(this._res);
+
+  TRes _res;
+
+  call({
+    String? id,
+    String? firstName,
+    String? lastName,
+    String? email,
+    String? phone,
+  }) =>
+      _res;
+}
+
+class Input$CustomerDeleteInput {
+  factory Input$CustomerDeleteInput({required String id}) =>
+      Input$CustomerDeleteInput._({
+        r'id': id,
+      });
+
+  Input$CustomerDeleteInput._(this._$data);
+
+  factory Input$CustomerDeleteInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    final l$id = data['id'];
+    result$data['id'] = (l$id as String);
+    return Input$CustomerDeleteInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String get id => (_$data['id'] as String);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    final l$id = id;
+    result$data['id'] = l$id;
+    return result$data;
+  }
+
+  CopyWith$Input$CustomerDeleteInput<Input$CustomerDeleteInput> get copyWith =>
+      CopyWith$Input$CustomerDeleteInput(
+        this,
+        (i) => i,
+      );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$CustomerDeleteInput ||
+        runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$id = id;
+    final lOther$id = other.id;
+    if (l$id != lOther$id) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$id = id;
+    return Object.hashAll([l$id]);
+  }
+}
+
+abstract class CopyWith$Input$CustomerDeleteInput<TRes> {
+  factory CopyWith$Input$CustomerDeleteInput(
+    Input$CustomerDeleteInput instance,
+    TRes Function(Input$CustomerDeleteInput) then,
+  ) = _CopyWithImpl$Input$CustomerDeleteInput;
+
+  factory CopyWith$Input$CustomerDeleteInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$CustomerDeleteInput;
+
+  TRes call({String? id});
+}
+
+class _CopyWithImpl$Input$CustomerDeleteInput<TRes>
+    implements CopyWith$Input$CustomerDeleteInput<TRes> {
+  _CopyWithImpl$Input$CustomerDeleteInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$CustomerDeleteInput _instance;
+
+  final TRes Function(Input$CustomerDeleteInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({Object? id = _undefined}) => _then(Input$CustomerDeleteInput._({
+        ..._instance._$data,
+        if (id != _undefined && id != null) 'id': (id as String),
+      }));
+}
+
+class _CopyWithStubImpl$Input$CustomerDeleteInput<TRes>
+    implements CopyWith$Input$CustomerDeleteInput<TRes> {
+  _CopyWithStubImpl$Input$CustomerDeleteInput(this._res);
+
+  TRes _res;
+
+  call({String? id}) => _res;
+}
+
+class Input$OrderUpdateInput {
+  factory Input$OrderUpdateInput({
+    required String id,
+    String? note,
+  }) =>
+      Input$OrderUpdateInput._({
+        r'id': id,
+        if (note != null) r'note': note,
+      });
+
+  Input$OrderUpdateInput._(this._$data);
+
+  factory Input$OrderUpdateInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    final l$id = data['id'];
+    result$data['id'] = (l$id as String);
+    if (data.containsKey('note')) {
+      final l$note = data['note'];
+      result$data['note'] = (l$note as String?);
+    }
+    return Input$OrderUpdateInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String get id => (_$data['id'] as String);
+
+  String? get note => (_$data['note'] as String?);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    final l$id = id;
+    result$data['id'] = l$id;
+    if (_$data.containsKey('note')) {
+      final l$note = note;
+      result$data['note'] = l$note;
+    }
+    return result$data;
+  }
+
+  CopyWith$Input$OrderUpdateInput<Input$OrderUpdateInput> get copyWith =>
+      CopyWith$Input$OrderUpdateInput(
+        this,
+        (i) => i,
+      );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$OrderUpdateInput || runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$id = id;
+    final lOther$id = other.id;
+    if (l$id != lOther$id) {
+      return false;
+    }
+    final l$note = note;
+    final lOther$note = other.note;
+    if (_$data.containsKey('note') != other._$data.containsKey('note')) {
+      return false;
+    }
+    if (l$note != lOther$note) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$id = id;
+    final l$note = note;
+    return Object.hashAll([
+      l$id,
+      _$data.containsKey('note') ? l$note : const {},
+    ]);
+  }
+}
+
+abstract class CopyWith$Input$OrderUpdateInput<TRes> {
+  factory CopyWith$Input$OrderUpdateInput(
+    Input$OrderUpdateInput instance,
+    TRes Function(Input$OrderUpdateInput) then,
+  ) = _CopyWithImpl$Input$OrderUpdateInput;
+
+  factory CopyWith$Input$OrderUpdateInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$OrderUpdateInput;
+
+  TRes call({
+    String? id,
+    String? note,
+  });
+}
+
+class _CopyWithImpl$Input$OrderUpdateInput<TRes>
+    implements CopyWith$Input$OrderUpdateInput<TRes> {
+  _CopyWithImpl$Input$OrderUpdateInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$OrderUpdateInput _instance;
+
+  final TRes Function(Input$OrderUpdateInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({
+    Object? id = _undefined,
+    Object? note = _undefined,
+  }) =>
+      _then(Input$OrderUpdateInput._({
+        ..._instance._$data,
+        if (id != _undefined && id != null) 'id': (id as String),
+        if (note != _undefined) 'note': (note as String?),
+      }));
+}
+
+class _CopyWithStubImpl$Input$OrderUpdateInput<TRes>
+    implements CopyWith$Input$OrderUpdateInput<TRes> {
+  _CopyWithStubImpl$Input$OrderUpdateInput(this._res);
+
+  TRes _res;
+
+  call({
+    String? id,
+    String? note,
+  }) =>
+      _res;
+}
+
+class Input$WebhookSubscriptionInput {
+  factory Input$WebhookSubscriptionInput({
+    String? callbackUrl,
+    Enum$WebhookSubscriptionFormat? format,
+    String? filter,
+    List<String>? includeFields,
+    List<String>? metafieldNamespaces,
+    String? apiVersion,
+  }) =>
+      Input$WebhookSubscriptionInput._({
+        if (callbackUrl != null) r'callbackUrl': callbackUrl,
+        if (format != null) r'format': format,
+        if (filter != null) r'filter': filter,
+        if (includeFields != null) r'includeFields': includeFields,
+        if (metafieldNamespaces != null)
+          r'metafieldNamespaces': metafieldNamespaces,
+        if (apiVersion != null) r'apiVersion': apiVersion,
+      });
+
+  Input$WebhookSubscriptionInput._(this._$data);
+
+  factory Input$WebhookSubscriptionInput.fromJson(Map<String, dynamic> data) {
+    final result$data = <String, dynamic>{};
+    if (data.containsKey('callbackUrl')) {
+      final l$callbackUrl = data['callbackUrl'];
+      result$data['callbackUrl'] = (l$callbackUrl as String?);
+    }
+    if (data.containsKey('format')) {
+      final l$format = data['format'];
+      result$data['format'] = l$format == null
+          ? null
+          : fromJson$Enum$WebhookSubscriptionFormat((l$format as String));
+    }
+    if (data.containsKey('filter')) {
+      final l$filter = data['filter'];
+      result$data['filter'] = (l$filter as String?);
+    }
+    if (data.containsKey('includeFields')) {
+      final l$includeFields = data['includeFields'];
+      result$data['includeFields'] = (l$includeFields as List<dynamic>?)
+          ?.map((e) => (e as String))
+          .toList();
+    }
+    if (data.containsKey('metafieldNamespaces')) {
+      final l$metafieldNamespaces = data['metafieldNamespaces'];
+      result$data['metafieldNamespaces'] =
+          (l$metafieldNamespaces as List<dynamic>?)
+              ?.map((e) => (e as String))
+              .toList();
+    }
+    if (data.containsKey('apiVersion')) {
+      final l$apiVersion = data['apiVersion'];
+      result$data['apiVersion'] = (l$apiVersion as String?);
+    }
+    return Input$WebhookSubscriptionInput._(result$data);
+  }
+
+  Map<String, dynamic> _$data;
+
+  String? get callbackUrl => (_$data['callbackUrl'] as String?);
+
+  Enum$WebhookSubscriptionFormat? get format =>
+      (_$data['format'] as Enum$WebhookSubscriptionFormat?);
+
+  String? get filter => (_$data['filter'] as String?);
+
+  List<String>? get includeFields => (_$data['includeFields'] as List<String>?);
+
+  List<String>? get metafieldNamespaces =>
+      (_$data['metafieldNamespaces'] as List<String>?);
+
+  String? get apiVersion => (_$data['apiVersion'] as String?);
+
+  Map<String, dynamic> toJson() {
+    final result$data = <String, dynamic>{};
+    if (_$data.containsKey('callbackUrl')) {
+      final l$callbackUrl = callbackUrl;
+      result$data['callbackUrl'] = l$callbackUrl;
+    }
+    if (_$data.containsKey('format')) {
+      final l$format = format;
+      result$data['format'] = l$format == null
+          ? null
+          : toJson$Enum$WebhookSubscriptionFormat(l$format);
+    }
+    if (_$data.containsKey('filter')) {
+      final l$filter = filter;
+      result$data['filter'] = l$filter;
+    }
+    if (_$data.containsKey('includeFields')) {
+      final l$includeFields = includeFields;
+      result$data['includeFields'] = l$includeFields?.map((e) => e).toList();
+    }
+    if (_$data.containsKey('metafieldNamespaces')) {
+      final l$metafieldNamespaces = metafieldNamespaces;
+      result$data['metafieldNamespaces'] =
+          l$metafieldNamespaces?.map((e) => e).toList();
+    }
+    if (_$data.containsKey('apiVersion')) {
+      final l$apiVersion = apiVersion;
+      result$data['apiVersion'] = l$apiVersion;
+    }
+    return result$data;
+  }
+
+  CopyWith$Input$WebhookSubscriptionInput<Input$WebhookSubscriptionInput>
+      get copyWith => CopyWith$Input$WebhookSubscriptionInput(
+            this,
+            (i) => i,
+          );
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is! Input$WebhookSubscriptionInput ||
+        runtimeType != other.runtimeType) {
+      return false;
+    }
+    final l$callbackUrl = callbackUrl;
+    final lOther$callbackUrl = other.callbackUrl;
+    if (_$data.containsKey('callbackUrl') !=
+        other._$data.containsKey('callbackUrl')) {
+      return false;
+    }
+    if (l$callbackUrl != lOther$callbackUrl) {
+      return false;
+    }
+    final l$format = format;
+    final lOther$format = other.format;
+    if (_$data.containsKey('format') != other._$data.containsKey('format')) {
+      return false;
+    }
+    if (l$format != lOther$format) {
+      return false;
+    }
+    final l$filter = filter;
+    final lOther$filter = other.filter;
+    if (_$data.containsKey('filter') != other._$data.containsKey('filter')) {
+      return false;
+    }
+    if (l$filter != lOther$filter) {
+      return false;
+    }
+    final l$includeFields = includeFields;
+    final lOther$includeFields = other.includeFields;
+    if (_$data.containsKey('includeFields') !=
+        other._$data.containsKey('includeFields')) {
+      return false;
+    }
+    if (l$includeFields != null && lOther$includeFields != null) {
+      if (l$includeFields.length != lOther$includeFields.length) {
+        return false;
+      }
+      for (int i = 0; i < l$includeFields.length; i++) {
+        final l$includeFields$entry = l$includeFields[i];
+        final lOther$includeFields$entry = lOther$includeFields[i];
+        if (l$includeFields$entry != lOther$includeFields$entry) {
+          return false;
+        }
+      }
+    } else if (l$includeFields != lOther$includeFields) {
+      return false;
+    }
+    final l$metafieldNamespaces = metafieldNamespaces;
+    final lOther$metafieldNamespaces = other.metafieldNamespaces;
+    if (_$data.containsKey('metafieldNamespaces') !=
+        other._$data.containsKey('metafieldNamespaces')) {
+      return false;
+    }
+    if (l$metafieldNamespaces != null && lOther$metafieldNamespaces != null) {
+      if (l$metafieldNamespaces.length != lOther$metafieldNamespaces.length) {
+        return false;
+      }
+      for (int i = 0; i < l$metafieldNamespaces.length; i++) {
+        final l$metafieldNamespaces$entry = l$metafieldNamespaces[i];
+        final lOther$metafieldNamespaces$entry = lOther$metafieldNamespaces[i];
+        if (l$metafieldNamespaces$entry != lOther$metafieldNamespaces$entry) {
+          return false;
+        }
+      }
+    } else if (l$metafieldNamespaces != lOther$metafieldNamespaces) {
+      return false;
+    }
+    final l$apiVersion = apiVersion;
+    final lOther$apiVersion = other.apiVersion;
+    if (_$data.containsKey('apiVersion') !=
+        other._$data.containsKey('apiVersion')) {
+      return false;
+    }
+    if (l$apiVersion != lOther$apiVersion) {
+      return false;
+    }
+    return true;
+  }
+
+  @override
+  int get hashCode {
+    final l$callbackUrl = callbackUrl;
+    final l$format = format;
+    final l$filter = filter;
+    final l$includeFields = includeFields;
+    final l$metafieldNamespaces = metafieldNamespaces;
+    final l$apiVersion = apiVersion;
+    return Object.hashAll([
+      _$data.containsKey('callbackUrl') ? l$callbackUrl : const {},
+      _$data.containsKey('format') ? l$format : const {},
+      _$data.containsKey('filter') ? l$filter : const {},
+      _$data.containsKey('includeFields')
+          ? l$includeFields == null
+              ? null
+              : Object.hashAll(l$includeFields.map((v) => v))
+          : const {},
+      _$data.containsKey('metafieldNamespaces')
+          ? l$metafieldNamespaces == null
+              ? null
+              : Object.hashAll(l$metafieldNamespaces.map((v) => v))
+          : const {},
+      _$data.containsKey('apiVersion') ? l$apiVersion : const {},
+    ]);
+  }
+}
+
+abstract class CopyWith$Input$WebhookSubscriptionInput<TRes> {
+  factory CopyWith$Input$WebhookSubscriptionInput(
+    Input$WebhookSubscriptionInput instance,
+    TRes Function(Input$WebhookSubscriptionInput) then,
+  ) = _CopyWithImpl$Input$WebhookSubscriptionInput;
+
+  factory CopyWith$Input$WebhookSubscriptionInput.stub(TRes res) =
+      _CopyWithStubImpl$Input$WebhookSubscriptionInput;
+
+  TRes call({
+    String? callbackUrl,
+    Enum$WebhookSubscriptionFormat? format,
+    String? filter,
+    List<String>? includeFields,
+    List<String>? metafieldNamespaces,
+    String? apiVersion,
+  });
+}
+
+class _CopyWithImpl$Input$WebhookSubscriptionInput<TRes>
+    implements CopyWith$Input$WebhookSubscriptionInput<TRes> {
+  _CopyWithImpl$Input$WebhookSubscriptionInput(
+    this._instance,
+    this._then,
+  );
+
+  final Input$WebhookSubscriptionInput _instance;
+
+  final TRes Function(Input$WebhookSubscriptionInput) _then;
+
+  static const _undefined = <dynamic, dynamic>{};
+
+  TRes call({
+    Object? callbackUrl = _undefined,
+    Object? format = _undefined,
+    Object? filter = _undefined,
+    Object? includeFields = _undefined,
+    Object? metafieldNamespaces = _undefined,
+    Object? apiVersion = _undefined,
+  }) =>
+      _then(Input$WebhookSubscriptionInput._({
+        ..._instance._$data,
+        if (callbackUrl != _undefined) 'callbackUrl': (callbackUrl as String?),
+        if (format != _undefined)
+          'format': (format as Enum$WebhookSubscriptionFormat?),
+        if (filter != _undefined) 'filter': (filter as String?),
+        if (includeFields != _undefined)
+          'includeFields': (includeFields as List<String>?),
+        if (metafieldNamespaces != _undefined)
+          'metafieldNamespaces': (metafieldNamespaces as List<String>?),
+        if (apiVersion != _undefined) 'apiVersion': (apiVersion as String?),
+      }));
+}
+
+class _CopyWithStubImpl$Input$WebhookSubscriptionInput<TRes>
+    implements CopyWith$Input$WebhookSubscriptionInput<TRes> {
+  _CopyWithStubImpl$Input$WebhookSubscriptionInput(this._res);
+
+  TRes _res;
+
+  call({
+    String? callbackUrl,
+    Enum$WebhookSubscriptionFormat? format,
+    String? filter,
+    List<String>? includeFields,
+    List<String>? metafieldNamespaces,
+    String? apiVersion,
+  }) =>
+      _res;
+}
+
+enum Enum$ProductStatus {
+  ACTIVE,
+  ARCHIVED,
+  DRAFT,
+  $unknown;
+
+  factory Enum$ProductStatus.fromJson(String value) =>
+      fromJson$Enum$ProductStatus(value);
+
+  String toJson() => toJson$Enum$ProductStatus(this);
+}
+
+String toJson$Enum$ProductStatus(Enum$ProductStatus e) {
+  switch (e) {
+    case Enum$ProductStatus.ACTIVE:
+      return r'ACTIVE';
+    case Enum$ProductStatus.ARCHIVED:
+      return r'ARCHIVED';
+    case Enum$ProductStatus.DRAFT:
+      return r'DRAFT';
+    case Enum$ProductStatus.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$ProductStatus fromJson$Enum$ProductStatus(String value) {
+  switch (value) {
+    case r'ACTIVE':
+      return Enum$ProductStatus.ACTIVE;
+    case r'ARCHIVED':
+      return Enum$ProductStatus.ARCHIVED;
+    case r'DRAFT':
+      return Enum$ProductStatus.DRAFT;
+    default:
+      return Enum$ProductStatus.$unknown;
+  }
+}
+
+enum Enum$CurrencyCode {
+  USD,
+  EUR,
+  GBP,
+  CAD,
+  AUD,
+  JPY,
+  TRY,
+  $unknown;
+
+  factory Enum$CurrencyCode.fromJson(String value) =>
+      fromJson$Enum$CurrencyCode(value);
+
+  String toJson() => toJson$Enum$CurrencyCode(this);
+}
+
+String toJson$Enum$CurrencyCode(Enum$CurrencyCode e) {
+  switch (e) {
+    case Enum$CurrencyCode.USD:
+      return r'USD';
+    case Enum$CurrencyCode.EUR:
+      return r'EUR';
+    case Enum$CurrencyCode.GBP:
+      return r'GBP';
+    case Enum$CurrencyCode.CAD:
+      return r'CAD';
+    case Enum$CurrencyCode.AUD:
+      return r'AUD';
+    case Enum$CurrencyCode.JPY:
+      return r'JPY';
+    case Enum$CurrencyCode.TRY:
+      return r'TRY';
+    case Enum$CurrencyCode.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$CurrencyCode fromJson$Enum$CurrencyCode(String value) {
+  switch (value) {
+    case r'USD':
+      return Enum$CurrencyCode.USD;
+    case r'EUR':
+      return Enum$CurrencyCode.EUR;
+    case r'GBP':
+      return Enum$CurrencyCode.GBP;
+    case r'CAD':
+      return Enum$CurrencyCode.CAD;
+    case r'AUD':
+      return Enum$CurrencyCode.AUD;
+    case r'JPY':
+      return Enum$CurrencyCode.JPY;
+    case r'TRY':
+      return Enum$CurrencyCode.TRY;
+    default:
+      return Enum$CurrencyCode.$unknown;
+  }
+}
+
+enum Enum$WeightUnit {
+  KILOGRAMS,
+  GRAMS,
+  POUNDS,
+  OUNCES,
+  $unknown;
+
+  factory Enum$WeightUnit.fromJson(String value) =>
+      fromJson$Enum$WeightUnit(value);
+
+  String toJson() => toJson$Enum$WeightUnit(this);
+}
+
+String toJson$Enum$WeightUnit(Enum$WeightUnit e) {
+  switch (e) {
+    case Enum$WeightUnit.KILOGRAMS:
+      return r'KILOGRAMS';
+    case Enum$WeightUnit.GRAMS:
+      return r'GRAMS';
+    case Enum$WeightUnit.POUNDS:
+      return r'POUNDS';
+    case Enum$WeightUnit.OUNCES:
+      return r'OUNCES';
+    case Enum$WeightUnit.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$WeightUnit fromJson$Enum$WeightUnit(String value) {
+  switch (value) {
+    case r'KILOGRAMS':
+      return Enum$WeightUnit.KILOGRAMS;
+    case r'GRAMS':
+      return Enum$WeightUnit.GRAMS;
+    case r'POUNDS':
+      return Enum$WeightUnit.POUNDS;
+    case r'OUNCES':
+      return Enum$WeightUnit.OUNCES;
+    default:
+      return Enum$WeightUnit.$unknown;
+  }
+}
+
+enum Enum$EmailMarketingConsentState {
+  NOT_SUBSCRIBED,
+  SUBSCRIBED,
+  UNSUBSCRIBED,
+  $unknown;
+
+  factory Enum$EmailMarketingConsentState.fromJson(String value) =>
+      fromJson$Enum$EmailMarketingConsentState(value);
+
+  String toJson() => toJson$Enum$EmailMarketingConsentState(this);
+}
+
+String toJson$Enum$EmailMarketingConsentState(
+    Enum$EmailMarketingConsentState e) {
+  switch (e) {
+    case Enum$EmailMarketingConsentState.NOT_SUBSCRIBED:
+      return r'NOT_SUBSCRIBED';
+    case Enum$EmailMarketingConsentState.SUBSCRIBED:
+      return r'SUBSCRIBED';
+    case Enum$EmailMarketingConsentState.UNSUBSCRIBED:
+      return r'UNSUBSCRIBED';
+    case Enum$EmailMarketingConsentState.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$EmailMarketingConsentState fromJson$Enum$EmailMarketingConsentState(
+    String value) {
+  switch (value) {
+    case r'NOT_SUBSCRIBED':
+      return Enum$EmailMarketingConsentState.NOT_SUBSCRIBED;
+    case r'SUBSCRIBED':
+      return Enum$EmailMarketingConsentState.SUBSCRIBED;
+    case r'UNSUBSCRIBED':
+      return Enum$EmailMarketingConsentState.UNSUBSCRIBED;
+    default:
+      return Enum$EmailMarketingConsentState.$unknown;
+  }
+}
+
+enum Enum$EmailMarketingConsentOptInLevel {
+  SINGLE_OPT_IN,
+  DOUBLE_OPT_IN,
+  CONFIRMED_OPT_IN,
+  $unknown;
+
+  factory Enum$EmailMarketingConsentOptInLevel.fromJson(String value) =>
+      fromJson$Enum$EmailMarketingConsentOptInLevel(value);
+
+  String toJson() => toJson$Enum$EmailMarketingConsentOptInLevel(this);
+}
+
+String toJson$Enum$EmailMarketingConsentOptInLevel(
+    Enum$EmailMarketingConsentOptInLevel e) {
+  switch (e) {
+    case Enum$EmailMarketingConsentOptInLevel.SINGLE_OPT_IN:
+      return r'SINGLE_OPT_IN';
+    case Enum$EmailMarketingConsentOptInLevel.DOUBLE_OPT_IN:
+      return r'DOUBLE_OPT_IN';
+    case Enum$EmailMarketingConsentOptInLevel.CONFIRMED_OPT_IN:
+      return r'CONFIRMED_OPT_IN';
+    case Enum$EmailMarketingConsentOptInLevel.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$EmailMarketingConsentOptInLevel
+    fromJson$Enum$EmailMarketingConsentOptInLevel(String value) {
+  switch (value) {
+    case r'SINGLE_OPT_IN':
+      return Enum$EmailMarketingConsentOptInLevel.SINGLE_OPT_IN;
+    case r'DOUBLE_OPT_IN':
+      return Enum$EmailMarketingConsentOptInLevel.DOUBLE_OPT_IN;
+    case r'CONFIRMED_OPT_IN':
+      return Enum$EmailMarketingConsentOptInLevel.CONFIRMED_OPT_IN;
+    default:
+      return Enum$EmailMarketingConsentOptInLevel.$unknown;
+  }
+}
+
+enum Enum$WebhookSubscriptionTopic {
+  ORDERS_CREATE,
+  ORDERS_DELETE,
+  ORDERS_UPDATE,
+  ORDERS_PAID,
+  ORDERS_CANCELLED,
+  ORDERS_FULFILLED,
+  ORDERS_PARTIALLY_FULFILLED,
+  CUSTOMERS_CREATE,
+  CUSTOMERS_DELETE,
+  CUSTOMERS_UPDATE,
+  PRODUCTS_CREATE,
+  PRODUCTS_DELETE,
+  PRODUCTS_UPDATE,
+  INVENTORY_LEVELS_UPDATE,
+  INVENTORY_ITEMS_CREATE,
+  INVENTORY_ITEMS_UPDATE,
+  INVENTORY_ITEMS_DELETE,
+  APP_UNINSTALLED,
+  CARTS_CREATE,
+  CARTS_UPDATE,
+  CHECKOUTS_CREATE,
+  CHECKOUTS_DELETE,
+  CHECKOUTS_UPDATE,
+  COLLECTIONS_CREATE,
+  COLLECTIONS_DELETE,
+  COLLECTIONS_UPDATE,
+  METAOBJECTS_CREATE,
+  METAOBJECTS_DELETE,
+  METAOBJECTS_UPDATE,
+  $unknown;
+
+  factory Enum$WebhookSubscriptionTopic.fromJson(String value) =>
+      fromJson$Enum$WebhookSubscriptionTopic(value);
+
+  String toJson() => toJson$Enum$WebhookSubscriptionTopic(this);
+}
+
+String toJson$Enum$WebhookSubscriptionTopic(Enum$WebhookSubscriptionTopic e) {
+  switch (e) {
+    case Enum$WebhookSubscriptionTopic.ORDERS_CREATE:
+      return r'ORDERS_CREATE';
+    case Enum$WebhookSubscriptionTopic.ORDERS_DELETE:
+      return r'ORDERS_DELETE';
+    case Enum$WebhookSubscriptionTopic.ORDERS_UPDATE:
+      return r'ORDERS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.ORDERS_PAID:
+      return r'ORDERS_PAID';
+    case Enum$WebhookSubscriptionTopic.ORDERS_CANCELLED:
+      return r'ORDERS_CANCELLED';
+    case Enum$WebhookSubscriptionTopic.ORDERS_FULFILLED:
+      return r'ORDERS_FULFILLED';
+    case Enum$WebhookSubscriptionTopic.ORDERS_PARTIALLY_FULFILLED:
+      return r'ORDERS_PARTIALLY_FULFILLED';
+    case Enum$WebhookSubscriptionTopic.CUSTOMERS_CREATE:
+      return r'CUSTOMERS_CREATE';
+    case Enum$WebhookSubscriptionTopic.CUSTOMERS_DELETE:
+      return r'CUSTOMERS_DELETE';
+    case Enum$WebhookSubscriptionTopic.CUSTOMERS_UPDATE:
+      return r'CUSTOMERS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.PRODUCTS_CREATE:
+      return r'PRODUCTS_CREATE';
+    case Enum$WebhookSubscriptionTopic.PRODUCTS_DELETE:
+      return r'PRODUCTS_DELETE';
+    case Enum$WebhookSubscriptionTopic.PRODUCTS_UPDATE:
+      return r'PRODUCTS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.INVENTORY_LEVELS_UPDATE:
+      return r'INVENTORY_LEVELS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.INVENTORY_ITEMS_CREATE:
+      return r'INVENTORY_ITEMS_CREATE';
+    case Enum$WebhookSubscriptionTopic.INVENTORY_ITEMS_UPDATE:
+      return r'INVENTORY_ITEMS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.INVENTORY_ITEMS_DELETE:
+      return r'INVENTORY_ITEMS_DELETE';
+    case Enum$WebhookSubscriptionTopic.APP_UNINSTALLED:
+      return r'APP_UNINSTALLED';
+    case Enum$WebhookSubscriptionTopic.CARTS_CREATE:
+      return r'CARTS_CREATE';
+    case Enum$WebhookSubscriptionTopic.CARTS_UPDATE:
+      return r'CARTS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.CHECKOUTS_CREATE:
+      return r'CHECKOUTS_CREATE';
+    case Enum$WebhookSubscriptionTopic.CHECKOUTS_DELETE:
+      return r'CHECKOUTS_DELETE';
+    case Enum$WebhookSubscriptionTopic.CHECKOUTS_UPDATE:
+      return r'CHECKOUTS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.COLLECTIONS_CREATE:
+      return r'COLLECTIONS_CREATE';
+    case Enum$WebhookSubscriptionTopic.COLLECTIONS_DELETE:
+      return r'COLLECTIONS_DELETE';
+    case Enum$WebhookSubscriptionTopic.COLLECTIONS_UPDATE:
+      return r'COLLECTIONS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.METAOBJECTS_CREATE:
+      return r'METAOBJECTS_CREATE';
+    case Enum$WebhookSubscriptionTopic.METAOBJECTS_DELETE:
+      return r'METAOBJECTS_DELETE';
+    case Enum$WebhookSubscriptionTopic.METAOBJECTS_UPDATE:
+      return r'METAOBJECTS_UPDATE';
+    case Enum$WebhookSubscriptionTopic.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$WebhookSubscriptionTopic fromJson$Enum$WebhookSubscriptionTopic(
+    String value) {
+  switch (value) {
+    case r'ORDERS_CREATE':
+      return Enum$WebhookSubscriptionTopic.ORDERS_CREATE;
+    case r'ORDERS_DELETE':
+      return Enum$WebhookSubscriptionTopic.ORDERS_DELETE;
+    case r'ORDERS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.ORDERS_UPDATE;
+    case r'ORDERS_PAID':
+      return Enum$WebhookSubscriptionTopic.ORDERS_PAID;
+    case r'ORDERS_CANCELLED':
+      return Enum$WebhookSubscriptionTopic.ORDERS_CANCELLED;
+    case r'ORDERS_FULFILLED':
+      return Enum$WebhookSubscriptionTopic.ORDERS_FULFILLED;
+    case r'ORDERS_PARTIALLY_FULFILLED':
+      return Enum$WebhookSubscriptionTopic.ORDERS_PARTIALLY_FULFILLED;
+    case r'CUSTOMERS_CREATE':
+      return Enum$WebhookSubscriptionTopic.CUSTOMERS_CREATE;
+    case r'CUSTOMERS_DELETE':
+      return Enum$WebhookSubscriptionTopic.CUSTOMERS_DELETE;
+    case r'CUSTOMERS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.CUSTOMERS_UPDATE;
+    case r'PRODUCTS_CREATE':
+      return Enum$WebhookSubscriptionTopic.PRODUCTS_CREATE;
+    case r'PRODUCTS_DELETE':
+      return Enum$WebhookSubscriptionTopic.PRODUCTS_DELETE;
+    case r'PRODUCTS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.PRODUCTS_UPDATE;
+    case r'INVENTORY_LEVELS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.INVENTORY_LEVELS_UPDATE;
+    case r'INVENTORY_ITEMS_CREATE':
+      return Enum$WebhookSubscriptionTopic.INVENTORY_ITEMS_CREATE;
+    case r'INVENTORY_ITEMS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.INVENTORY_ITEMS_UPDATE;
+    case r'INVENTORY_ITEMS_DELETE':
+      return Enum$WebhookSubscriptionTopic.INVENTORY_ITEMS_DELETE;
+    case r'APP_UNINSTALLED':
+      return Enum$WebhookSubscriptionTopic.APP_UNINSTALLED;
+    case r'CARTS_CREATE':
+      return Enum$WebhookSubscriptionTopic.CARTS_CREATE;
+    case r'CARTS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.CARTS_UPDATE;
+    case r'CHECKOUTS_CREATE':
+      return Enum$WebhookSubscriptionTopic.CHECKOUTS_CREATE;
+    case r'CHECKOUTS_DELETE':
+      return Enum$WebhookSubscriptionTopic.CHECKOUTS_DELETE;
+    case r'CHECKOUTS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.CHECKOUTS_UPDATE;
+    case r'COLLECTIONS_CREATE':
+      return Enum$WebhookSubscriptionTopic.COLLECTIONS_CREATE;
+    case r'COLLECTIONS_DELETE':
+      return Enum$WebhookSubscriptionTopic.COLLECTIONS_DELETE;
+    case r'COLLECTIONS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.COLLECTIONS_UPDATE;
+    case r'METAOBJECTS_CREATE':
+      return Enum$WebhookSubscriptionTopic.METAOBJECTS_CREATE;
+    case r'METAOBJECTS_DELETE':
+      return Enum$WebhookSubscriptionTopic.METAOBJECTS_DELETE;
+    case r'METAOBJECTS_UPDATE':
+      return Enum$WebhookSubscriptionTopic.METAOBJECTS_UPDATE;
+    default:
+      return Enum$WebhookSubscriptionTopic.$unknown;
+  }
+}
+
+enum Enum$WebhookSubscriptionFormat {
+  JSON,
+  XML,
+  $unknown;
+
+  factory Enum$WebhookSubscriptionFormat.fromJson(String value) =>
+      fromJson$Enum$WebhookSubscriptionFormat(value);
+
+  String toJson() => toJson$Enum$WebhookSubscriptionFormat(this);
+}
+
+String toJson$Enum$WebhookSubscriptionFormat(Enum$WebhookSubscriptionFormat e) {
+  switch (e) {
+    case Enum$WebhookSubscriptionFormat.JSON:
+      return r'JSON';
+    case Enum$WebhookSubscriptionFormat.XML:
+      return r'XML';
+    case Enum$WebhookSubscriptionFormat.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$WebhookSubscriptionFormat fromJson$Enum$WebhookSubscriptionFormat(
+    String value) {
+  switch (value) {
+    case r'JSON':
+      return Enum$WebhookSubscriptionFormat.JSON;
+    case r'XML':
+      return Enum$WebhookSubscriptionFormat.XML;
+    default:
+      return Enum$WebhookSubscriptionFormat.$unknown;
+  }
+}
+
+enum Enum$__TypeKind {
+  SCALAR,
+  OBJECT,
+  INTERFACE,
+  UNION,
+  ENUM,
+  INPUT_OBJECT,
+  LIST,
+  NON_NULL,
+  $unknown;
+
+  factory Enum$__TypeKind.fromJson(String value) =>
+      fromJson$Enum$__TypeKind(value);
+
+  String toJson() => toJson$Enum$__TypeKind(this);
+}
+
+String toJson$Enum$__TypeKind(Enum$__TypeKind e) {
+  switch (e) {
+    case Enum$__TypeKind.SCALAR:
+      return r'SCALAR';
+    case Enum$__TypeKind.OBJECT:
+      return r'OBJECT';
+    case Enum$__TypeKind.INTERFACE:
+      return r'INTERFACE';
+    case Enum$__TypeKind.UNION:
+      return r'UNION';
+    case Enum$__TypeKind.ENUM:
+      return r'ENUM';
+    case Enum$__TypeKind.INPUT_OBJECT:
+      return r'INPUT_OBJECT';
+    case Enum$__TypeKind.LIST:
+      return r'LIST';
+    case Enum$__TypeKind.NON_NULL:
+      return r'NON_NULL';
+    case Enum$__TypeKind.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$__TypeKind fromJson$Enum$__TypeKind(String value) {
+  switch (value) {
+    case r'SCALAR':
+      return Enum$__TypeKind.SCALAR;
+    case r'OBJECT':
+      return Enum$__TypeKind.OBJECT;
+    case r'INTERFACE':
+      return Enum$__TypeKind.INTERFACE;
+    case r'UNION':
+      return Enum$__TypeKind.UNION;
+    case r'ENUM':
+      return Enum$__TypeKind.ENUM;
+    case r'INPUT_OBJECT':
+      return Enum$__TypeKind.INPUT_OBJECT;
+    case r'LIST':
+      return Enum$__TypeKind.LIST;
+    case r'NON_NULL':
+      return Enum$__TypeKind.NON_NULL;
+    default:
+      return Enum$__TypeKind.$unknown;
+  }
+}
+
+enum Enum$__DirectiveLocation {
+  QUERY,
+  MUTATION,
+  SUBSCRIPTION,
+  FIELD,
+  FRAGMENT_DEFINITION,
+  FRAGMENT_SPREAD,
+  INLINE_FRAGMENT,
+  VARIABLE_DEFINITION,
+  SCHEMA,
+  SCALAR,
+  OBJECT,
+  FIELD_DEFINITION,
+  ARGUMENT_DEFINITION,
+  INTERFACE,
+  UNION,
+  ENUM,
+  ENUM_VALUE,
+  INPUT_OBJECT,
+  INPUT_FIELD_DEFINITION,
+  $unknown;
+
+  factory Enum$__DirectiveLocation.fromJson(String value) =>
+      fromJson$Enum$__DirectiveLocation(value);
+
+  String toJson() => toJson$Enum$__DirectiveLocation(this);
+}
+
+String toJson$Enum$__DirectiveLocation(Enum$__DirectiveLocation e) {
+  switch (e) {
+    case Enum$__DirectiveLocation.QUERY:
+      return r'QUERY';
+    case Enum$__DirectiveLocation.MUTATION:
+      return r'MUTATION';
+    case Enum$__DirectiveLocation.SUBSCRIPTION:
+      return r'SUBSCRIPTION';
+    case Enum$__DirectiveLocation.FIELD:
+      return r'FIELD';
+    case Enum$__DirectiveLocation.FRAGMENT_DEFINITION:
+      return r'FRAGMENT_DEFINITION';
+    case Enum$__DirectiveLocation.FRAGMENT_SPREAD:
+      return r'FRAGMENT_SPREAD';
+    case Enum$__DirectiveLocation.INLINE_FRAGMENT:
+      return r'INLINE_FRAGMENT';
+    case Enum$__DirectiveLocation.VARIABLE_DEFINITION:
+      return r'VARIABLE_DEFINITION';
+    case Enum$__DirectiveLocation.SCHEMA:
+      return r'SCHEMA';
+    case Enum$__DirectiveLocation.SCALAR:
+      return r'SCALAR';
+    case Enum$__DirectiveLocation.OBJECT:
+      return r'OBJECT';
+    case Enum$__DirectiveLocation.FIELD_DEFINITION:
+      return r'FIELD_DEFINITION';
+    case Enum$__DirectiveLocation.ARGUMENT_DEFINITION:
+      return r'ARGUMENT_DEFINITION';
+    case Enum$__DirectiveLocation.INTERFACE:
+      return r'INTERFACE';
+    case Enum$__DirectiveLocation.UNION:
+      return r'UNION';
+    case Enum$__DirectiveLocation.ENUM:
+      return r'ENUM';
+    case Enum$__DirectiveLocation.ENUM_VALUE:
+      return r'ENUM_VALUE';
+    case Enum$__DirectiveLocation.INPUT_OBJECT:
+      return r'INPUT_OBJECT';
+    case Enum$__DirectiveLocation.INPUT_FIELD_DEFINITION:
+      return r'INPUT_FIELD_DEFINITION';
+    case Enum$__DirectiveLocation.$unknown:
+      return r'$unknown';
+  }
+}
+
+Enum$__DirectiveLocation fromJson$Enum$__DirectiveLocation(String value) {
+  switch (value) {
+    case r'QUERY':
+      return Enum$__DirectiveLocation.QUERY;
+    case r'MUTATION':
+      return Enum$__DirectiveLocation.MUTATION;
+    case r'SUBSCRIPTION':
+      return Enum$__DirectiveLocation.SUBSCRIPTION;
+    case r'FIELD':
+      return Enum$__DirectiveLocation.FIELD;
+    case r'FRAGMENT_DEFINITION':
+      return Enum$__DirectiveLocation.FRAGMENT_DEFINITION;
+    case r'FRAGMENT_SPREAD':
+      return Enum$__DirectiveLocation.FRAGMENT_SPREAD;
+    case r'INLINE_FRAGMENT':
+      return Enum$__DirectiveLocation.INLINE_FRAGMENT;
+    case r'VARIABLE_DEFINITION':
+      return Enum$__DirectiveLocation.VARIABLE_DEFINITION;
+    case r'SCHEMA':
+      return Enum$__DirectiveLocation.SCHEMA;
+    case r'SCALAR':
+      return Enum$__DirectiveLocation.SCALAR;
+    case r'OBJECT':
+      return Enum$__DirectiveLocation.OBJECT;
+    case r'FIELD_DEFINITION':
+      return Enum$__DirectiveLocation.FIELD_DEFINITION;
+    case r'ARGUMENT_DEFINITION':
+      return Enum$__DirectiveLocation.ARGUMENT_DEFINITION;
+    case r'INTERFACE':
+      return Enum$__DirectiveLocation.INTERFACE;
+    case r'UNION':
+      return Enum$__DirectiveLocation.UNION;
+    case r'ENUM':
+      return Enum$__DirectiveLocation.ENUM;
+    case r'ENUM_VALUE':
+      return Enum$__DirectiveLocation.ENUM_VALUE;
+    case r'INPUT_OBJECT':
+      return Enum$__DirectiveLocation.INPUT_OBJECT;
+    case r'INPUT_FIELD_DEFINITION':
+      return Enum$__DirectiveLocation.INPUT_FIELD_DEFINITION;
+    default:
+      return Enum$__DirectiveLocation.$unknown;
+  }
+}
+
+const possibleTypesMap = <String, Set<String>>{
+  'WebhookEndpoint': {
+    'WebhookHttpEndpoint',
+    'WebhookEventBridgeEndpoint',
+    'WebhookPubSubEndpoint',
+  }
+};

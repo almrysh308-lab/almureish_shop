@@ -1,0 +1,67 @@
+{
+    "application_config": {
+        "app_name": "Dashboard",
+        "app_version": "1.0.0"
+    },
+    "common": {
+        "skip": "Skip",
+        "back": "Back",
+        "next": "Next",
+        "done": "Done",
+        "continue": "Continue",
+        "cancel": "Cancel",
+        "save": "Save",
+        "edit": "Edit",
+        "delete": "Delete",
+        "loading": "Loading...",
+        "please_wait": "Please wait...",
+        "success": "Success!",
+        "error": "Error",
+        "warning": "Warning",
+        "info": "Information",
+        "error_title": "Something went wrong!",
+        "error_message": "An unexpected error occurred. Please try again.",
+        "retry": "Retry",
+        "refresh": "Refresh",
+        "completed": "Completed!",
+        "redirecting": "Redirecting...",
+        "image_missing": "Image missing",
+        "no_data": "No data available",
+        "coming_soon": "Coming soon"
+    },
+    "views": {
+        "splash": {
+            "made_by": "Made by",
+            "mf": "MasterFabric"
+        },
+        "onboarding": {
+            "page1": {
+                "title": "Welcome to OSMEA!",
+                "description": "OSMEA Dashboard helps you manage your store efficiently from products to orders and analytics so you can stay in control and focus on growth.",
+                "button_text": "Next"
+            },
+            "page2": {
+                "title": "Manage With Ease",
+                "description": "OSMEA Dashboard streamlines store management from listings to orders giving you full control and the freedom to grow your mobile commerce business.",
+                "button_text": "Next"
+            },
+            "page3": {
+                "title": "Built for Scale and Simplicity",
+                "description": "OSMEA Dashboard scales with your business, delivering smart, secure tools to manage any number of storefronts efficiently and on brand.",
+                "button_text": "Done"
+            },
+            "skip": "Skip"
+        },
+        "welcome": {
+            "title": "Welcome to OSMEA Dashboard",
+            "subtitle": "Ready to start managing your store?",
+            "description": "Your complete e-commerce management solution is ready. Start organizing your products, tracking orders, and growing your business with powerful analytics and insights.",
+            "manage_your_store": "Manage Your Store",
+            "get_started": "Get Started",
+            
+            "loading_message": "Setting up your dashboard...",
+            "success_message": "Welcome setup completed successfully!",
+            "error_message": "Failed to initialize welcome screen"
+        }
+    }
+}

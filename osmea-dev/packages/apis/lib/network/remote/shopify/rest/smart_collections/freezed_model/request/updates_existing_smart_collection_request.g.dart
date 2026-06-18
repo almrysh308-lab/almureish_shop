@@ -1,0 +1,89 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'updates_existing_smart_collection_request.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+_$UpdateSmartCollectionRequestImpl _$$UpdateSmartCollectionRequestImplFromJson(
+        Map<String, dynamic> json) =>
+    _$UpdateSmartCollectionRequestImpl(
+      smartCollection: json['smart_collection'] == null
+          ? null
+          : SmartCollection.fromJson(
+              json['smart_collection'] as Map<String, dynamic>),
+    );
+
+Map<String, dynamic> _$$UpdateSmartCollectionRequestImplToJson(
+    _$UpdateSmartCollectionRequestImpl instance) {
+  final val = <String, dynamic>{};
+
+  void writeNotNull(String key, dynamic value) {
+    if (value != null) {
+      val[key] = value;
+    }
+  }
+
+  writeNotNull('smart_collection', instance.smartCollection?.toJson());
+  return val;
+}
+
+_$SmartCollectionImpl _$$SmartCollectionImplFromJson(
+        Map<String, dynamic> json) =>
+    _$SmartCollectionImpl(
+      id: (json['id'] as num?)?.toInt(),
+      title: json['title'] as String?,
+      bodyHtml: json['body_html'] as String?,
+      sortOrder: json['sort_order'] as String?,
+      disjunctive: json['disjunctive'] as bool?,
+      templateSuffix: json['template_suffix'],
+      handle: json['handle'] as String?,
+      rules: (json['rules'] as List<dynamic>?)
+          ?.map((e) => Rule.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      publishedScope: json['published_scope'] as String?,
+    );
+
+Map<String, dynamic> _$$SmartCollectionImplToJson(
+    _$SmartCollectionImpl instance) {
+  final val = <String, dynamic>{};
+
+  void writeNotNull(String key, dynamic value) {
+    if (value != null) {
+      val[key] = value;
+    }
+  }
+
+  writeNotNull('id', instance.id);
+  writeNotNull('title', instance.title);
+  writeNotNull('body_html', instance.bodyHtml);
+  writeNotNull('sort_order', instance.sortOrder);
+  writeNotNull('disjunctive', instance.disjunctive);
+  writeNotNull('template_suffix', instance.templateSuffix);
+  writeNotNull('handle', instance.handle);
+  writeNotNull('rules', instance.rules?.map((e) => e.toJson()).toList());
+  writeNotNull('published_scope', instance.publishedScope);
+  return val;
+}
+
+_$RuleImpl _$$RuleImplFromJson(Map<String, dynamic> json) => _$RuleImpl(
+      column: json['column'] as String?,
+      relation: json['relation'] as String?,
+      condition: json['condition'] as String?,
+    );
+
+Map<String, dynamic> _$$RuleImplToJson(_$RuleImpl instance) {
+  final val = <String, dynamic>{};
+
+  void writeNotNull(String key, dynamic value) {
+    if (value != null) {
+      val[key] = value;
+    }
+  }
+
+  writeNotNull('column', instance.column);
+  writeNotNull('relation', instance.relation);
+  writeNotNull('condition', instance.condition);
+  return val;
+}

@@ -1,0 +1,379 @@
+{
+    "@@locale": "ar",
+    "localLanguageCode": "ar_SA",
+    "campaignView": {
+        "title": "حملة",
+        "subtitle": "عرض خاص",
+        "loading": "جارٍ تحميل الحملة...",
+        "error": "فشل تحميل الحملة",
+        "navigation": "جارٍ الانتقال إلى الرئيسية..."
+    },
+    "cartView": {
+        "appBar": {
+            "title": "سلة التسوق",
+            "refreshTooltip": "تحديث السلة"
+        },
+        "loading": "جارٍ تحميل السلة...",
+        "error": {
+            "tryAgain": "حاول مجدداً",
+            "goBack": "العودة",
+            "retry": "إعادة المحاولة"
+        },
+        "empty": {
+            "title": "سلتك فارغة",
+            "subtitle": "أضف بعض المنتجات للبدء",
+            "continueShopping": "متابعة التسوق"
+        },
+        "messages": {
+            "noCartLoaded": "لم يتم تحميل أي سلة",
+            "noCartToken": "لا يوجد رمز سلة",
+            "itemNotFound": "العنصر غير موجود في السلة",
+            "signInRequired": "يرجى تسجيل الدخول لإتمام عملية الشراء"
+        },
+        "checkout": {
+            "completePurchase": "إتمام الشراء",
+            "authenticationError": "خطأ في التحقق: {error}"
+        },
+        "widgets": {
+            "item": {
+                "defaultName": "هذا المنتج",
+                "remove": {
+                    "title": "إزالة المنتج",
+                    "message": "هل أنت متأكد من إزالة \"{productName}\" من سلتك؟",
+                    "cancel": "إلغاء",
+                    "confirm": "إزالة",
+                    "tooltip": "إزالة المنتج",
+                    "swipeLabel": "إزالة",
+                    "removedMessage": "تمت إزالة المنتج من السلة",
+                    "undo": "تراجع"
+                },
+                "productCount": {
+                    "prefix": "تحتوي سلتك على ",
+                    "product": "منتج",
+                    "products": "منتجات",
+                    "suffix": " في هذا الطلب"
+                }
+            },
+            "orderSummary": {
+                "title": "ملخص الطلب",
+                "subtotal": "المجموع الفرعي",
+                "discount": "الخصم",
+                "shipping": "الشحن",
+                "shippingCalculated": "يُحسب عند الدفع",
+                "tax": "الضريبة",
+                "taxCalculated": "تُحسب عند الدفع",
+                "total": "الإجمالي",
+                "checkout": "الدفع",
+                "checkoutError": "خطأ في بدء الدفع: {error}"
+            },
+            "coupon": {
+                "inputHint": "كود الخصم",
+                "apply": "تطبيق",
+                "removeTooltip": "إزالة الكوبون",
+                "comingSoon": "ميزة تطبيق الكوبون قادمة قريباً!"
+            }
+        }
+    },
+    "checkoutView": {
+        "appBar": {
+            "title": "الدفع"
+        },
+        "loading": {
+            "loadingCheckout": "جارٍ تحميل صفحة الدفع...",
+            "processingOrder": "جارٍ معالجة الطلب...",
+            "creatingOrder": "جارٍ إنشاء الطلب..."
+        },
+        "orderSuccess": {
+            "title": "تم تقديم الطلب بنجاح!",
+            "description": "تم استلام طلبك وجارٍ معالجته.",
+            "totalAmount": "إجمالي المبلغ",
+            "orderId": "رقم الطلب",
+            "status": "الحالة",
+            "backToHome": "العودة للرئيسية"
+        },
+        "steps": {
+            "address": "العنوان",
+            "shipping": "الشحن",
+            "payment": "الدفع",
+            "summary": "الملخص",
+            "selectShipping": "اختر طريقة الشحن",
+            "shippingDescription": "اختر كيف تريد تسليم طلبك",
+            "selectPayment": "اختر طريقة الدفع",
+            "orderReview": "مراجعة الطلب"
+        },
+        "summary": {
+            "title": "ملخص الطلب",
+            "subtitle": "يرجى مراجعة تفاصيل طلبك قبل التأكيد",
+            "deliveryAddress": "عنوان التوصيل",
+            "shippingMethod": "طريقة الشحن",
+            "paymentMethod": "طريقة الدفع",
+            "edit": "تعديل",
+            "noShippingSelected": "لم يتم اختيار طريقة شحن",
+            "noPaymentSelected": "لم يتم اختيار طريقة دفع"
+        },
+        "sections": {
+            "billingAddress": "عنوان الفوترة",
+            "shippingAddress": "عنوان الشحن",
+            "sameAsBilling": "نفس عنوان الفوترة",
+            "orderTotal": "إجمالي الطلب"
+        },
+        "formFields": {
+            "firstName": "الاسم الأول",
+            "lastName": "اسم العائلة",
+            "email": "البريد الإلكتروني",
+            "phone": "رقم الهاتف",
+            "addressLine1": "العنوان السطر الأول",
+            "addressLine2": "العنوان السطر الثاني (اختياري)",
+            "city": "المدينة",
+            "state": "المنطقة/الولاية",
+            "postcode": "الرمز البريدي",
+            "country": "الدولة",
+            "required": "مطلوب",
+            "invalidEmail": "بريد إلكتروني غير صحيح"
+        },
+        "shipping": {
+            "noMethodsAvailable": "لا توجد طرق شحن متاحة",
+            "contactSupport": "يرجى التواصل مع الدعم للمساعدة",
+            "free": "مجاناً"
+        },
+        "orderSummary": {
+            "subtotal": "المجموع الفرعي",
+            "shipping": "الشحن",
+            "tax": "الضريبة",
+            "total": "الإجمالي"
+        },
+        "payment": {
+            "bankTransfer": "تحويل بنكي",
+            "bankTransferSubtitle": "تحويل بنكي مباشر",
+            "cashOnDelivery": "الدفع عند الاستلام",
+            "cashOnDeliverySubtitle": "ادفع عند استلام طلبك",
+            "creditCard": "بطاقة ائتمانية",
+            "creditCardSubtitle": "ادفع بأمان ببطاقتك",
+            "deliveryAddress": "عنوان التوصيل",
+            "shippingMethod": "طريقة الشحن",
+            "standardShipping": "الشحن العادي",
+            "noAddressSet": "لم يتم تحديد عنوان"
+        },
+        "buttons": {
+            "back": "رجوع",
+            "continueToShipping": "متابعة إلى الشحن",
+            "continueToPayment": "متابعة إلى الدفع",
+            "continueToSummary": "متابعة إلى الملخص",
+            "completeOrder": "إتمام الطلب",
+            "placeOrder": "تأكيد الطلب"
+        },
+        "messages": {
+            "fillRequiredFields": "يرجى تعبئة جميع الحقول المطلوبة",
+            "selectShippingMethod": "يرجى اختيار طريقة الشحن",
+            "selectPaymentMethod": "يرجى اختيار طريقة الدفع",
+            "selectAddress": "يرجى اختيار عنوان أو إضافة عنوان جديد"
+        }
+    },
+    "favoriteCategoriesView": {
+        "appBar": {
+            "title": "الفئات المفضلة"
+        },
+        "remove": {
+            "title": "تمت الإزالة من المفضلة",
+            "message": "تمت إزالة الفئة من مفضلتك",
+            "undo": "تراجع"
+        }
+    },
+    "homeView": {
+        "error": {
+            "tryAgain": "حاول مجدداً",
+            "goBack": "العودة"
+        },
+        "widgets": {
+            "search": {
+                "placeholder": "ابحث عن منتجات، علامات تجارية، فئات..."
+            },
+            "recommended": {
+                "title": "موصى به لك",
+                "seeAll": "عرض الكل",
+                "defaultProductName": "منتج",
+                "wishlist": {
+                    "removed": {
+                        "title": "تمت الإزالة من المفضلة",
+                        "message": "تمت إزالة المنتج من مفضلتك",
+                        "undo": "تراجع"
+                    },
+                    "added": {
+                        "title": "تمت الإضافة للمفضلة",
+                        "message": "تمت إضافة المنتج إلى مفضلتك",
+                        "undo": "تراجع"
+                    }
+                }
+            }
+        }
+    },
+    "productDetailView": {
+        "appBar": {
+            "title": "تفاصيل المنتج"
+        },
+        "error": {
+            "failedToAddToCart": "فشل إضافة المنتج للسلة: {message}",
+            "tryAgain": "حاول مجدداً",
+            "goBack": "العودة"
+        },
+        "addToCart": {
+            "button": "إضافة للسلة",
+            "popup": {
+                "title": "تمت إضافة المنتج للسلة",
+                "successMessage": "تمت إضافة المنتج بنجاح إلى سلتك.",
+                "continueShopping": "متابعة التسوق",
+                "checkout": "الدفع",
+                "failedToLoad": "فشل تحميل السلة",
+                "retry": "إعادة المحاولة",
+                "loading": "جارٍ تحميل السلة...",
+                "itemCount": {
+                    "single": "لديك منتج واحد في سلتك",
+                    "multiple": "لديك {count} منتجات مختلفة في سلتك"
+                }
+            },
+            "selectAllOptions": "يرجى اختيار جميع الخيارات"
+        },
+        "wishlist": {
+            "added": {
+                "title": "تمت الإضافة للمفضلة",
+                "message": "تمت إضافة المنتج إلى مفضلتك"
+            },
+            "removed": {
+                "title": "تمت الإزالة من المفضلة",
+                "message": "تمت إزالة المنتج من مفضلتك"
+            },
+            "undo": "تراجع"
+        },
+        "reviews": {
+            "title": "التقييمات",
+            "titleWithCount": "التقييمات ({count})",
+            "empty": {
+                "title": "لا توجد تقييمات بعد",
+                "message": "لم يتم تقييم هذا المنتج بعد."
+            },
+            "anonymous": "مجهول",
+            "verified": "مشتري موثق"
+        },
+        "description": {
+            "showMore": "عرض المزيد",
+            "showLess": "عرض أقل",
+            "details": "التفاصيل"
+        },
+        "share": {
+            "failed": "فشل مشاركة المنتج",
+            "error": "خطأ أثناء مشاركة المنتج"
+        },
+        "discount": "خصم {percentage}%",
+        "unknownProduct": "منتج غير معروف"
+    },
+    "productListView": {
+        "appBar": {
+            "title": "المنتجات",
+            "backTooltip": "رجوع"
+        },
+        "actions": {
+            "sort": "ترتيب",
+            "filters": "تصفية"
+        },
+        "sort": {
+            "title": "ترتيب حسب",
+            "subtitle": "اختر طريقة ترتيب المنتجات"
+        },
+        "filters": {
+            "title": "التصفية",
+            "subtitle": "تصفية المنتجات حسب الفئات والسعر وأكثر",
+            "apply": "تطبيق",
+            "cancel": "إلغاء"
+        },
+        "empty": {
+            "title": "لم يتم العثور على منتجات",
+            "message": "حاول تعديل المرشحات أو مصطلحات البحث",
+            "clearAll": "مسح جميع المرشحات"
+        },
+        "wishlist": {
+            "added": "تمت الإضافة للمفضلة",
+            "removed": "تمت الإزالة من المفضلة"
+        },
+        "widgets": {
+            "chips": {
+                "onSale": "تخفيضات",
+                "featured": "مميز",
+                "clearAll": "مسح الكل",
+                "categoryFallback": "الفئة {categoryId}",
+                "unnamedTag": "وسم بلا اسم"
+            },
+            "stockStatus": {
+                "inStock": "متوفر",
+                "outOfStock": "غير متوفر",
+                "onBackorder": "طلب مسبق"
+            },
+            "tags": {
+                "loadError": "فشل تحميل الوسوم: {error}"
+            }
+        }
+    },
+    "wishlistView": {
+        "appBar": {
+            "title": "المفضلة",
+            "titleWithCount": "المفضلة ({count})",
+            "favoriteCategoriesTooltip": "الفئات المفضلة",
+            "removeAllTooltip": "إزالة الكل"
+        },
+        "removeAll": {
+            "dialog": {
+                "title": "إزالة كل المفضلة؟",
+                "subtitle": "هل أنت متأكد من إزالة جميع المنتجات من مفضلتك؟ لا يمكن التراجع عن هذا الإجراء.",
+                "cancel": "إلغاء",
+                "confirm": "إزالة الكل"
+            },
+            "snackbar": {
+                "title": "تمت إزالة كل المفضلة",
+                "message": "تمت إزالة جميع المنتجات من مفضلتك",
+                "undo": "تراجع"
+            }
+        },
+        "addToCart": {
+            "dialog": {
+                "title": "إضافة للسلة؟",
+                "subtitle": "اختر ما تريد فعله بهذا المنتج المحفوظ.",
+                "addKeepSaved": "إضافة والاحتفاظ بالحفظ",
+                "addRemoveFromSaved": "إضافة وإزالة من المحفوظات",
+                "cancel": "إلغاء"
+            }
+        },
+        "remove": {
+            "dismissible": "إزالة",
+            "dialog": {
+                "title": "إزالة من المفضلة؟",
+                "subtitle": "هل أنت متأكد من إزالة هذا المنتج من مفضلتك؟",
+                "cancel": "إلغاء",
+                "confirm": "إزالة"
+            },
+            "snackbar": {
+                "title": "تمت الإزالة من المفضلة",
+                "message": "تمت إزالة المنتج من مفضلتك",
+                "undo": "تراجع"
+            }
+        },
+        "defaultProductName": "منتج"
+    },
+    "searchView": {
+        "loading": {
+            "categories": "جارٍ تحميل الفئات...",
+            "brands": "جارٍ تحميل الماركات...",
+            "almostReady": "على وشك الاكتمال..."
+        },
+        "error": {
+            "failedToLoadCategories": "فشل تحميل الفئات",
+            "retry": "إعادة المحاولة"
+        },
+        "sections": {
+            "brands": "الماركات",
+            "categories": "الفئات"
+        },
+        "fallbacks": {
+            "brand": "ماركة",
+            "category": "فئة"
+        }
+    }
+}

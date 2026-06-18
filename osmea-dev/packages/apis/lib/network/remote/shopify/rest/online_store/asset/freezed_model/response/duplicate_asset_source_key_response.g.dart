@@ -1,0 +1,51 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'duplicate_asset_source_key_response.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+_$DuplicateAssetSourceKeyResponseImpl
+    _$$DuplicateAssetSourceKeyResponseImplFromJson(Map<String, dynamic> json) =>
+        _$DuplicateAssetSourceKeyResponseImpl(
+          asset: Asset.fromJson(json['asset'] as Map<String, dynamic>),
+        );
+
+Map<String, dynamic> _$$DuplicateAssetSourceKeyResponseImplToJson(
+        _$DuplicateAssetSourceKeyResponseImpl instance) =>
+    <String, dynamic>{
+      'asset': instance.asset.toJson(),
+    };
+
+_$AssetImpl _$$AssetImplFromJson(Map<String, dynamic> json) => _$AssetImpl(
+      key: json['key'] as String,
+      publicUrl: json['public_url'],
+      createdAt: json['created_at'] as String,
+      updatedAt: json['updated_at'] as String,
+      contentType: json['content_type'] as String,
+      size: (json['size'] as num).toInt(),
+      checksum: json['checksum'] as String,
+      themeId: (json['theme_id'] as num).toInt(),
+    );
+
+Map<String, dynamic> _$$AssetImplToJson(_$AssetImpl instance) {
+  final val = <String, dynamic>{
+    'key': instance.key,
+  };
+
+  void writeNotNull(String key, dynamic value) {
+    if (value != null) {
+      val[key] = value;
+    }
+  }
+
+  writeNotNull('public_url', instance.publicUrl);
+  val['created_at'] = instance.createdAt;
+  val['updated_at'] = instance.updatedAt;
+  val['content_type'] = instance.contentType;
+  val['size'] = instance.size;
+  val['checksum'] = instance.checksum;
+  val['theme_id'] = instance.themeId;
+  return val;
+}

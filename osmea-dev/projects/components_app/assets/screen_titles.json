@@ -1,0 +1,208 @@
+{
+  "screens": {
+    "info_screen": {
+      "title": "Info",
+      "subtitle": "Component Library Information"
+    },
+    "button_example": {
+      "title": "Button",
+      "subtitle": "Comprehensive button component showcase"
+    },
+    "card_example": {
+      "title": "Card",
+      "subtitle": "Beautiful card component variations"
+    },
+    "avatar_example": {
+      "title": "Avatar",
+      "subtitle": "User avatar component showcase"
+    },
+    "badge_example": {
+      "title": "Badge",
+      "subtitle": "Notification and status badges"
+    },
+    "bottom_sheet_example": {
+      "title": "Bottom Sheet",
+      "subtitle": "Modal bottom sheet components"
+    },
+    "carousel_example": {
+      "title": "Carousel",
+      "subtitle": "Image and content carousel"
+    },
+    "checkbox_example": {
+      "title": "Checkbox",
+      "subtitle": "Selection and form checkboxes"
+    },
+    "chips_example": {
+      "title": "Chips",
+      "subtitle": "Filter and selection chips"
+    },
+    "colors_example": {
+      "title": "Colors",
+      "subtitle": "Design system color palette"
+    },
+    "counter_example": {
+      "title": "Counter",
+      "subtitle": "Number input and display components"
+    },
+    "divider_example": {
+      "title": "Divider",
+      "subtitle": "Content separation components"
+    },
+    "dropdown_example": {
+      "title": "Dropdown",
+      "subtitle": "Selection dropdown components"
+    },
+    "loading_example": {
+      "title": "Loading",
+      "subtitle": "Loading and progress indicators"
+    },
+    "progress_example": {
+      "title": "Progress",
+      "subtitle": "Progress bar and circular progress"
+    },
+    "radio_button_example": {
+      "title": "Radio Button",
+      "subtitle": "Single selection radio buttons"
+    },
+    "searchbar_example": {
+      "title": "Searchbar",
+      "subtitle": "Search input components"
+    },
+    "snackbar_example": {
+      "title": "Snackbar",
+      "subtitle": "Notification and feedback messages"
+    },
+    "stepper_example": {
+      "title": "Stepper",
+      "subtitle": "Multi-step form components"
+    },
+    "switch_button_example": {
+      "title": "Switch",
+      "subtitle": "Toggle switch components"
+    },
+    "tabbar_example": {
+      "title": "TabBar",
+      "subtitle": "Tab navigation components"
+    },
+    "text_example": {
+      "title": "Text",
+      "subtitle": "Typography and text components"
+    },
+    "text_field_example": {
+      "title": "TextField",
+      "subtitle": "Input field components"
+    },
+    "toast_example": {
+      "title": "Toast",
+      "subtitle": "Toast notification components"
+    },
+    "ticket_widget_example": {
+      "title": "Ticket",
+      "subtitle": "Ticket and card components"
+    },
+    "popup_example": {
+      "title": "Popup",
+      "subtitle": "Modal and popup components"
+    },
+    "dot_indicator_example": {
+      "title": "Dot Indicator",
+      "subtitle": "Page indicator components"
+    },
+    "appbar_example": {
+      "title": "AppBar",
+      "subtitle": "Application bar components"
+    },
+    "align_example": {
+      "title": "Align",
+      "subtitle": "Alignment utility components"
+    },
+    "center_example": {
+      "title": "Center",
+      "subtitle": "Centering utility components"
+    },
+    "clip_r_rect_example": {
+      "title": "ClipRRect",
+      "subtitle": "Rounded corner clipping"
+    },
+    "collapse_example": {
+      "title": "Collapse",
+      "subtitle": "Expandable content components"
+    },
+    "column_example": {
+      "title": "Column",
+      "subtitle": "Vertical layout components"
+    },
+    "container_example": {
+      "title": "Container",
+      "subtitle": "Container and box components"
+    },
+    "expanded_example": {
+      "title": "Expanded",
+      "subtitle": "Flexible space components"
+    },
+    "fitted_box_example": {
+      "title": "FittedBox",
+      "subtitle": "Fitted content components"
+    },
+    "flexible_example": {
+      "title": "Flexible",
+      "subtitle": "Flexible layout components"
+    },
+    "footer_example": {
+      "title": "Footer",
+      "subtitle": "Footer layout components"
+    },
+    "image_example": {
+      "title": "Image",
+      "subtitle": "Image display components"
+    },
+    "hero_image_detail": {
+      "title": "Hero Image Detail",
+      "subtitle": "Full-screen image view"
+    },
+    "list_item_example": {
+      "title": "ListItem",
+      "subtitle": "List item components"
+    },
+    "padding_example": {
+      "title": "Padding",
+      "subtitle": "Spacing and padding components"
+    },
+    "positioned_example": {
+      "title": "Positioned",
+      "subtitle": "Positioned layout components"
+    },
+    "rich_text_example": {
+      "title": "RichText",
+      "subtitle": "Rich text formatting components"
+    },
+    "row_example": {
+      "title": "Row",
+      "subtitle": "Horizontal layout components"
+    },
+    "scaffold_example": {
+      "title": "Scaffold",
+      "subtitle": "Page structure components"
+    },
+    "single_child_scroll_view_example": {
+      "title": "SingleChildScrollView",
+      "subtitle": "Scrollable content components"
+    },
+    "sized_box_example": {
+      "title": "SizedBox",
+      "subtitle": "Fixed size container components"
+    },
+    "spacer_example": {
+      "title": "Spacer",
+      "subtitle": "Flexible space components"
+    },
+    "stack_example": {
+      "title": "Stack",
+      "subtitle": "Layered layout components"
+    },
+    "wrap_example": {
+      "title": "Wrap",
+      "subtitle": "Wrapping layout components"
+    }
+  }
+} 

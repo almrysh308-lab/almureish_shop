@@ -1,0 +1,16 @@
+{
+    "@@locale": "ar",
+    "localLanguageCode": "ar_SA",
+    "appTitle": "المريش شوب",
+    "emptyText": "",
+    "cancel": "إلغاء",
+    "loading": "جارٍ التحميل...",
+    "error": "حدث خطأ.",
+    "maintenance": "وضع الصيانة.",
+    "empty": "لا توجد بيانات.",
+    "unauthorized": "غير مصرح بالوصول.",
+    "timeout": "انتهت مهلة الطلب.",
+    "undo": "تراجع",
+    "webview": "متصفح الويب",
+    "defaultMessage": "حدث خطأ غير متوقع. يرجى المحاولة مجدداً."
+}

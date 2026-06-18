@@ -1,0 +1,7 @@
+base_locale: ar  # اللغة الأساسية هي العربية 🇸🇦
+input_directory: assets/i18n
+output_directory: lib/gen
+translate_var: t
+output_file_name: translations.g.dart
+translation_overrides: true
+# Documentation: https://pub.dev/packages/slang

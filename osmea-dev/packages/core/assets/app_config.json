@@ -1,0 +1,583 @@
+{
+    "app_settings": {
+        "app_name": "المريش شوب",
+        "app_version": "1.0.0",
+        "build_number": "1",
+        "environment": "production",
+        "debug_mode": false,
+        "maintenance_mode": false
+    },
+    "api_configuration": {
+        "base_url": "https://api.masterfabric.co/",
+        "timeout_seconds": 30,
+        "retry_count": 3,
+        "enable_logging": false
+    },
+    "firebase_configuration": {
+        "analytics_enabled": true,
+        "crashlytics_enabled": true,
+        "performance_monitoring_enabled": true,
+        "remote_config_enabled": true,
+        "remote_config_fetch_timeout": 60,
+        "remote_config_cache_expiration": 3600
+    },
+    "ui_configuration": {
+        "theme_mode": "light",
+        "primary_color": "#2196F3",
+        "accent_color": "#FFC107",
+        "font_scale": 1,
+        "enable_haptic_feedback": true,
+        "enable_sound_effects": true
+    },
+    "search_view_configuration": {
+        "search_app_bar_color": "#FFFFFFFF",
+        "search_input_background_color": "#EBE5E5FF",
+        "search_bar_border_color": "#E0E0E0FF",
+        "action_icon_color": "#6B7280FF",
+        "search_bar_show_clear_button": true,
+        "search_bar_show_search_icon": true,
+        "elevation": 4,
+        "search_bar_size": "medium",
+        "search_bar_variant": "borderless",
+        "search_bar_border_radius": 20,
+        "title": "Search",
+        "search_hint": "Search products, brands, categories...",
+        "show_barcode_scanner": true,
+        "show_voice_search": true,
+        "show_back_button": true,
+        "action_button_spacing": 2,
+        "action_button_min_width": 32,
+        "action_button_min_height": 32,
+        "action_button_padding_all": 4,
+        "voice_search_prompt_title": "Speak now",
+        "voice_search_recording_title": "Listening...",
+        "voice_search_tooltip": "Voice search",
+        "barcode_scanner_tooltip": "Scan barcode",
+        "barcode_scanner_message": "Barcode scanner clicked!"
+    },
+    "security_configuration": {
+        "enable_ssl_pinning": true,
+        "certificate_validation": true,
+        "biometric_authentication": false,
+        "session_timeout_minutes": 30
+    },
+    "storage_configuration": {
+        "enable_encryption": true,
+        "cache_size_mb": 100,
+        "auto_cleanup_enabled": true,
+        "backup_enabled": false
+    },
+    "notification_configuration": {
+        "push_notifications_enabled": true,
+        "local_notifications_enabled": true,
+        "notification_sound": "default",
+        "vibration_enabled": true
+    },
+    "feature_flags": {
+        "onboarding_enabled": true,
+        "dark_mode_available": true,
+        "offline_mode_enabled": false,
+        "beta_features_enabled": false,
+        "analytics_opt_out_available": true
+    },
+    "splash_configuration": {
+        "enabled": true,
+        "style": "startup",
+        "duration_milliseconds": 2500,
+        "min_duration_milliseconds": 1000,
+        "logo_url": "https://github.com/masterfabric-mobile/osmea/blob/dev/projects/components_app/assets/images/osmea_logo_black.png",
+        "background_color": "#FFFFFF",
+        "show_loading_indicator": true,
+        "loading_indicator_color": "#2196F3",
+        "show_version_info": true,
+        "version_text_color": "#666666",
+        "fade_animation_enabled": true,
+        "animation_duration_milliseconds": 300,
+        "enable_logo_animation": true,
+        "logo_animation_type": "fade_scale",
+        "show_app_name": true,
+        "app_name_text_color": "#374151",
+        "app_name_font_size": 22,
+        "navigation_target": "/onboarding",
+        "fallback_navigation_target": "/home",
+        "check_connectivity": true,
+        "preload_critical_data": true,
+        "show_error_on_failure": false,
+        "retry_on_error": true,
+        "max_retry_attempts": 3,
+        "enable_dev_mode_tap": true,
+        "dev_mode_tap_count": 5
+    },
+    "localization_configuration": {
+        "default_language": "en",
+        "supported_languages": [
+            "en",
+            "tr",
+            "de",
+            "fr",
+            "es"
+        ],
+        "rtl_support": false,
+        "auto_detect_language": true
+    },
+    "performance_configuration": {
+        "image_cache_size_mb": 50,
+        "network_cache_size_mb": 25,
+        "lazy_loading_enabled": true,
+        "preload_critical_assets": true
+    },
+    "onboarding_configuration": {
+        "style": "basic",
+        "auto_advance_seconds": null,
+        "show_skip_button": true,
+        "show_page_indicator": true,
+        "animation_duration": 300,
+        "primary_color": "#2196F3",
+        "secondary_color": "#FFC107",
+        "pages": [
+            {
+                "title": "Welcome to OSMEA",
+                "description": "Build amazing applications with modern Flutter components.",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "button_text": null,
+                "skip_text": "Skip",
+                "next_text": "Next"
+            },
+            {
+                "title": "Powerful Components",
+                "description": "Easily bring your designs to life with 100+ customizable UI components.",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#F9FAFB",
+                "text_color": "#1F2937",
+                "button_text": null,
+                "skip_text": "Skip",
+                "next_text": "Continue"
+            },
+            {
+                "title": "Get Started Now!",
+                "description": "You're ready to discover the power of OSMEA UI Kit.",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#F0FDF4",
+                "text_color": "#166534",
+                "button_text": "Let's Start",
+                "skip_text": null,
+                "next_text": null
+            }
+        ]
+    },
+    "auth_configuration": {
+        "ui_style": {
+            "tab_container_radius": 12,
+            "tab_item_radius": 10,
+            "button_radius": 12,
+            "content_area_top_radius": 32,
+            "background_color": "#4A6FE8",
+            "horizontal_padding": 50
+        },
+        "sign_in": {
+            "app_name": "OSMEA",
+            "tab_sign_in": "Sign In",
+            "tab_sign_up": "Sign Up",
+            "email_label": "Email",
+            "email_hint": "Enter your email",
+            "password_label": "Password",
+            "password_hint": "Enter your password",
+            "remember_me_label": "Remember me",
+            "remember_me_default": true,
+            "forgot_password_label": "Forgot Password?",
+            "sign_in_button": "Continue",
+            "sign_in_button_loading": "Signing in...",
+            "logo_url": "https://github.com/masterfabric-mobile/osmea/blob/dev/projects/api_explorer/assets/images/osmea_logo_white.png?raw=true",
+            "logo_width": 120,
+            "logo_height": 120
+        },
+        "sign_up": {
+            "app_name": "OSMEA",
+            "tab_sign_in": "Sign In",
+            "tab_sign_up": "Sign Up",
+            "email_label": "Email",
+            "email_hint": "Enter your email",
+            "password_label": "Password",
+            "password_hint": "Enter your password",
+            "password_confirm_label": "Confirm Password",
+            "password_confirm_hint": "Confirm your password",
+            "marketing_consent_label": "I would like to receive promotional emails/SMS",
+            "privacy_policy_label": "I have read and accept the Privacy Policy",
+            "terms_label": "I have read and accept the Terms of Service",
+            "sign_up_button": "Create Account",
+            "sign_up_button_loading": "Creating account...",
+            "logo_url": "https://github.com/masterfabric-mobile/osmea/blob/dev/projects/api_explorer/assets/images/osmea_logo_white.png?raw=true",
+            "logo_width": 120,
+            "logo_height": 120,
+            "checklists": [
+                {
+                    "id": "marketing_consent",
+                    "label": "I would like to receive promotional emails/SMS",
+                    "required": false,
+                    "enabled": true
+                },
+                {
+                    "id": "privacy_policy",
+                    "label": "I have read and accept the Privacy Policy",
+                    "required": true,
+                    "enabled": true
+                },
+                {
+                    "id": "terms",
+                    "label": "I have read and accept the Terms of Service",
+                    "required": true,
+                    "enabled": true
+                }
+            ]
+        },
+        "forgot_password": {
+            "title": "Reset Password",
+            "subtitle": "Enter your email to reset"
+        }
+    },
+    "url_launcher_configuration": {
+        "social_media_urls": {
+            "x": "https://x.com/",
+            "instagram": "https://instagram.com/",
+            "facebook": "https://facebook.com/",
+            "linkedin": "https://linkedin.com/in/",
+            "youtube": "https://youtube.com/@",
+            "tiktok": "https://tiktok.com/@",
+            "snapchat": "https://snapchat.com/add/",
+            "github": "https://github.com/masterfabric-mobile/osmea",
+            "reddit": "https://reddit.com/u/",
+            "pinterest": "https://pinterest.com/",
+            "telegram": "https://t.me/",
+            "whatsapp": "https://wa.me/"
+        },
+        "music_urls": {
+            "spotify": "spotify:search:",
+            "apple_music": "music://search?term=",
+            "youtube_music": "https://music.youtube.com/search?q=",
+            "soundcloud": "https://soundcloud.com/search?q="
+        },
+        "video_urls": {
+            "youtube": "https://www.youtube.com/results?search_query=",
+            "netflix": "https://www.netflix.com/search?q=",
+            "disney_plus": "https://www.disneyplus.com/search?q=",
+            "prime_video": "https://www.primevideo.com/search?q="
+        },
+        "maps_urls": {
+            "google_maps": "https://www.google.com/maps/",
+            "apple_maps": "http://maps.apple.com/",
+            "waze": "waze://"
+        },
+        "website_urls": {
+            "main": "https://masterfabric.co/",
+            "osmea": "https://github.com/masterfabric-mobile/osmea",
+            "documentation": "https://github.com/masterfabric-mobile/osmea/tree/dev/docs"
+        },
+        "default_values": {
+            "phone_number": "+90 5xx xxx xxxx",
+            "email": "info@masterfabric.co",
+            "latitude": "41.0082",
+            "longitude": "28.9784",
+            "address": "Istanbul, Turkey",
+            "search_query": "Flutter Development",
+            "username": "masterfabric",
+            "url": "https://masterfabric.co"
+        }
+    },
+    "loading_configuration": {
+        "style": "startup",
+        "show_progress_indicator": true,
+        "progress_indicator_type": "circular",
+        "animation_duration": 300,
+        "fade_in_duration": 200,
+        "fade_out_duration": 200,
+        "primary_color": "#2196F3",
+        "secondary_color": "#FFC107",
+        "background_color": "#FFFFFF",
+        "text_color": "#374151",
+        "show_loading_text": true,
+        "loading_text": "Loading...",
+        "show_percentage": false,
+        "show_dots_animation": true,
+        "dots_count": 3,
+        "dots_animation_speed": 500,
+        "enable_blur_background": false,
+        "blur_intensity": 5,
+        "show_logo": true,
+        "logo_size": 48,
+        "logo_animation_enabled": true,
+        "logo_animation_type": "pulse",
+        "min_display_duration": 500,
+        "auto_hide_enabled": true,
+        "timeout_seconds": 30,
+        "show_cancel_button": false,
+        "cancel_button_text": "Cancel",
+        "show_retry_on_timeout": true,
+        "retry_button_text": "Retry",
+        "timeout_message": "Loading is taking longer than expected.",
+        "styles": {
+            "startup": {
+                "progress_indicator_type": "circular_fade",
+                "animation_type": "fade_scale",
+                "show_brand_elements": true,
+                "minimal_design": true
+            },
+            "space": {
+                "progress_indicator_type": "orbital",
+                "animation_type": "cosmic_fade",
+                "show_particles": true,
+                "background_color": "#F0F2F6FF",
+                "text_color": "#F1F5F9",
+                "primary_color": "#00D4FF"
+            },
+            "enterprise": {
+                "progress_indicator_type": "linear",
+                "animation_type": "professional_slide",
+                "show_progress_bar": true,
+                "corporate_design": true
+            }
+        }
+    },
+    "image_detail_configuration": {
+        "show_back_button": true,
+        "show_close_button": true,
+        "button_size": 40,
+        "button_padding": 12,
+        "button_icon_color": "#000000",
+        "button_background_color": "#FFFFFF",
+        "button_opacity": 0.8
+    },
+    "error_handling_configuration": {
+        "style": "enterprise",
+        "errorTitle": "Oops! Something went wrong",
+        "errorDescription": "We encountered an unexpected issue. Please try again or contact our support team if the problem persists.",
+        "background_color": "#F8FAFC",
+        "text_color": "#1F2937",
+        "auto_retry_seconds": null,
+        "show_retry_button": true,
+        "show_home_button": true,
+        "show_support_button": true,
+        "animation_duration": 400,
+        "primary_color": "#EF4444",
+        "secondary_color": "#F59E0B",
+        "support_email": "support@masterfabric.co",
+        "support_phone": "+90 5xx xxxx xxxx",
+        "common_under_message": "These warnings are displayed to users for general information purposes.",
+        "dev_warning_message": "This screen is for development purposes only.",
+        "prod_warning_message": "Should not be displayed in production environment.",
+        "error_pages": {
+            "general": {
+                "title": "An Error Occurred",
+                "description": "An unexpected error occurred. Please try again or contact our support team.",
+                "error_type": "general",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "retry_button_text": "Try Again",
+                "home_button_text": "Home",
+                "support_button_text": "Support",
+                "error_code": null
+            },
+            "network": {
+                "title": "No Internet Connection",
+                "description": "Check your internet connection and try again. Make sure your WiFi or mobile data connection is active.",
+                "error_type": "network",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "retry_button_text": "Reconnect",
+                "home_button_text": "Home",
+                "support_button_text": "Help",
+                "error_code": null
+            },
+            "server": {
+                "title": "Server Error",
+                "description": "We're experiencing a temporary issue with our servers. Please try again in a few minutes.",
+                "error_type": "server",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "retry_button_text": "Try Again",
+                "home_button_text": "Home",
+                "support_button_text": "Report",
+                "error_code": null
+            },
+            "authentication": {
+                "title": "Login Required",
+                "description": "You need to log in again to perform this operation.",
+                "error_type": "authentication",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "retry_button_text": "Log In",
+                "home_button_text": "Home",
+                "support_button_text": "Help",
+                "error_code": null
+            },
+            "maintenance": {
+                "title": "Maintenance Mode",
+                "description": "Our system is currently under maintenance. Please wait a moment for better service.",
+                "error_type": "maintenance",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FEF3C7",
+                "text_color": "#92400E",
+                "retry_button_text": "Check Again",
+                "home_button_text": "Home",
+                "support_button_text": "Get Info",
+                "error_code": null
+            }
+        }
+    },
+    "empty_view_configuration": {
+        "style": "startup",
+        "background_color": "#FFFFFF",
+        "text_color": "#1F2937",
+        "animation_duration": 400,
+        "primary_color": "#2196F3",
+        "secondary_color": "#FFC107",
+        "enable_haptic_feedback": true,
+        "default_empty_message": "No items found",
+        "show_action_button": true,
+        "empty_pages": [
+            {
+                "title": "No items found",
+                "description": "There are no items to display at the moment.",
+                "empty_type": "general",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": null
+            },
+            {
+                "title": "Your cart is empty",
+                "description": "Add items to your cart to see them here.",
+                "empty_type": "cart",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Start Shopping"
+            },
+            {
+                "title": "No results found",
+                "description": "Try adjusting your search terms or browse our categories.",
+                "empty_type": "search",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Browse Categories"
+            },
+            {
+                "title": "No favorites yet",
+                "description": "Start adding items to your favorites to see them here.",
+                "empty_type": "favorites",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Explore Products"
+            },
+            {
+                "title": "Your wishlist is empty",
+                "description": "Add items to your wishlist to save them for later.",
+                "empty_type": "wishlist",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Browse Products"
+            },
+            {
+                "title": "No products available",
+                "description": "There are no products to display at the moment.",
+                "empty_type": "products",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": null
+            },
+            {
+                "title": "No orders yet",
+                "description": "Your order history will appear here once you make a purchase.",
+                "empty_type": "orders",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Start Shopping"
+            },
+            {
+                "title": "No notifications",
+                "description": "You're all caught up! New notifications will appear here.",
+                "empty_type": "notifications",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": null
+            },
+            {
+                "title": "No messages",
+                "description": "Your messages will appear here when you receive them.",
+                "empty_type": "messages",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": null
+            },
+            {
+                "title": "No history",
+                "description": "Your browsing history will appear here.",
+                "empty_type": "history",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": null
+            },
+            {
+                "title": "No reviews yet",
+                "description": "Your reviews will appear here once you write them.",
+                "empty_type": "reviews",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Write a Review"
+            },
+            {
+                "title": "No addresses saved",
+                "description": "Add an address to make checkout faster.",
+                "empty_type": "addresses",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Add Address"
+            },
+            {
+                "title": "No payment methods",
+                "description": "Add a payment method to make checkout easier.",
+                "empty_type": "payments",
+                "icon_path": null,
+                "image_path": null,
+                "background_color": "#FFFFFF",
+                "text_color": "#374151",
+                "action_button_text": "Add Payment Method"
+            }
+        ]
+    }
+}

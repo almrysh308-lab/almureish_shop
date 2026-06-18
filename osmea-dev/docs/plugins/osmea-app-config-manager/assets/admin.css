@@ -1,0 +1,1216 @@
+/* OSMEA App Config Manager - Modern Admin Styles */
+
+/* Force override WordPress defaults */
+body.wp-admin .osmea-config-wrap,
+body.admin-color .osmea-config-wrap,
+#wpbody-content .osmea-config-wrap {
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+}
+
+:root {
+    --osmea-primary: #2563eb;
+    --osmea-primary-hover: #1d4ed8;
+    --osmea-primary-light: #dbeafe;
+    --osmea-success: #10b981;
+    --osmea-success-light: #d1fae5;
+    --osmea-error: #ef4444;
+    --osmea-error-light: #fee2e2;
+    --osmea-warning: #f59e0b;
+    --osmea-warning-light: #fef3c7;
+    --osmea-gray-50: #f9fafb;
+    --osmea-gray-100: #f3f4f6;
+    --osmea-gray-200: #e5e7eb;
+    --osmea-gray-300: #d1d5db;
+    --osmea-gray-600: #4b5563;
+    --osmea-gray-700: #374151;
+    --osmea-gray-800: #1f2937;
+    --osmea-gray-900: #111827;
+    --osmea-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --osmea-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    --osmea-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --osmea-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --osmea-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --osmea-radius: 8px;
+    --osmea-radius-lg: 12px;
+    --osmea-transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.osmea-config-wrap {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Layout: content on top, Configuration block at bottom */
+.osmea-config-form {
+    margin-top: 16px;
+}
+
+.osmea-config-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.osmea-config-footer {
+    order: 2;
+    padding: 20px 0 0;
+    border-top: 1px solid var(--osmea-gray-200, #e5e7eb);
+    margin-top: 8px;
+}
+
+.osmea-config-footer .osmea-config-actions {
+    flex-direction: row !important;
+}
+
+.osmea-config-title {
+    margin: 0 0 12px !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: var(--osmea-gray-800) !important;
+    line-height: 1.3 !important;
+}
+
+.osmea-config-meta {
+    font-size: 12px !important;
+    margin: 0 0 16px !important;
+    color: var(--osmea-gray-600) !important;
+    line-height: 1.5 !important;
+}
+
+.osmea-config-main {
+    order: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.osmea-config-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    margin-top: 0 !important;
+}
+
+.osmea-config-actions .button {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Legacy header (no longer used, backwards compat) */
+body.wp-admin .osmea-config-header,
+.osmea-config-wrap .osmea-config-header {
+    background: #fff !important;
+    border: 1px solid var(--osmea-gray-200) !important;
+    border-radius: var(--osmea-radius-lg) !important;
+    padding: 20px 24px !important;
+    margin: 20px 0 !important;
+    box-shadow: var(--osmea-shadow-sm) !important;
+}
+
+.osmea-meta-sep {
+    margin: 0 10px;
+    color: var(--osmea-gray-300);
+}
+
+.osmea-meta-item strong {
+    color: var(--osmea-gray-800);
+}
+
+/* Action Buttons */
+.osmea-config-actions {
+    margin-top: 20px !important;
+    display: flex !important;
+    gap: 12px !important;
+    flex-wrap: wrap !important;
+}
+
+.osmea-config-actions .button,
+body.wp-admin .osmea-config-actions .button,
+.osmea-config-wrap .osmea-config-actions .button {
+    margin: 0 !important;
+    padding: 10px 20px !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    border-radius: var(--osmea-radius) !important;
+    border: 1px solid var(--osmea-gray-300) !important;
+    background: #ffffff !important;
+    color: var(--osmea-gray-700) !important;
+    cursor: pointer !important;
+    transition: var(--osmea-transition) !important;
+    box-shadow: var(--osmea-shadow-sm) !important;
+    position: relative !important;
+    overflow: hidden !important;
+    height: auto !important;
+    line-height: 1.5 !important;
+}
+
+.osmea-config-actions .button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.osmea-config-actions .button:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.osmea-config-actions .button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--osmea-shadow-md);
+    border-color: var(--osmea-primary);
+    color: var(--osmea-primary);
+}
+
+.osmea-config-actions .button:active {
+    transform: translateY(0);
+    box-shadow: var(--osmea-shadow-sm);
+}
+
+.osmea-config-actions .button-primary,
+body.wp-admin .osmea-config-actions .button-primary {
+    background: linear-gradient(135deg, var(--osmea-primary) 0%, var(--osmea-primary-hover) 100%) !important;
+    border-color: var(--osmea-primary) !important;
+    color: #ffffff !important;
+    box-shadow: var(--osmea-shadow) !important;
+}
+
+.osmea-config-actions .button-primary:hover,
+body.wp-admin .osmea-config-actions .button-primary:hover {
+    background: linear-gradient(135deg, var(--osmea-primary-hover) 0%, #1e40af 100%) !important;
+    box-shadow: var(--osmea-shadow-lg) !important;
+    color: #ffffff !important;
+}
+
+/* Hidden JSON store – admin never sees raw JSON */
+.osmea-config-json-hidden,
+textarea.osmea-config-json-hidden,
+#osmea-config-json-store {
+    position: absolute !important;
+    left: -9999px !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* JSON Editor (kept for any legacy use) */
+.osmea-json-editor,
+body.wp-admin .osmea-json-editor,
+textarea.osmea-json-editor,
+#osmea_app_config_json {
+    font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', 'Courier New', Courier, monospace !important;
+    font-size: 14px !important;
+    line-height: 1.75 !important;
+    background: var(--osmea-gray-50) !important;
+    border: 2px solid var(--osmea-gray-200) !important;
+    border-radius: var(--osmea-radius-lg) !important;
+    padding: 20px !important;
+    resize: vertical !important;
+    min-height: 600px !important;
+    color: var(--osmea-gray-900) !important;
+    transition: var(--osmea-transition) !important;
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06) !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.osmea-json-editor:focus,
+body.wp-admin .osmea-json-editor:focus,
+textarea.osmea-json-editor:focus,
+#osmea_app_config_json:focus {
+    border-color: var(--osmea-primary) !important;
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06), 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+    outline: none !important;
+    background: #ffffff !important;
+}
+
+.osmea-json-editor::selection {
+    background: var(--osmea-primary-light);
+    color: var(--osmea-gray-900);
+}
+
+/* JSON Status Indicator */
+body.wp-admin .osmea-json-status,
+.osmea-json-status,
+#osmea-json-status {
+    margin-top: 16px !important;
+    padding: 14px 18px !important;
+    border-radius: var(--osmea-radius) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    display: none !important;
+    align-items: center !important;
+    gap: 10px !important;
+    animation: slideIn 0.3s ease-out !important;
+    box-shadow: var(--osmea-shadow-sm) !important;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body.wp-admin .osmea-json-status.valid,
+.osmea-json-status.valid,
+#osmea-json-status.valid {
+    background: linear-gradient(135deg, var(--osmea-success-light) 0%, #ecfdf5 100%) !important;
+    border: 1px solid var(--osmea-success) !important;
+    color: #065f46 !important;
+    display: flex !important;
+}
+
+body.wp-admin .osmea-json-status.valid::before,
+.osmea-json-status.valid::before,
+#osmea-json-status.valid::before {
+    content: '✓' !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+    background: var(--osmea-success) !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-size: 14px !important;
+}
+
+body.wp-admin .osmea-json-status.invalid,
+.osmea-json-status.invalid,
+#osmea-json-status.invalid {
+    background: linear-gradient(135deg, var(--osmea-error-light) 0%, #fef2f2 100%) !important;
+    border: 1px solid var(--osmea-error) !important;
+    color: #991b1b !important;
+    display: flex !important;
+}
+
+/* Unsaved changes notice */
+body.wp-admin .osmea-json-status.unsaved,
+.osmea-json-status.unsaved,
+#osmea-json-status.unsaved {
+    background: linear-gradient(135deg, var(--osmea-warning-light) 0%, #fffbeb 100%) !important;
+    border: 1px solid var(--osmea-warning) !important;
+    color: #92400e !important;
+    display: flex !important;
+}
+
+body.wp-admin .osmea-json-status.unsaved::before,
+.osmea-json-status.unsaved::before,
+#osmea-json-status.unsaved::before {
+    content: '●' !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+    background: var(--osmea-warning) !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-size: 14px !important;
+}
+
+body.wp-admin .osmea-json-status.invalid::before,
+.osmea-json-status.invalid::before,
+#osmea-json-status.invalid::before {
+    content: '✕' !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+    background: var(--osmea-error) !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-size: 14px !important;
+}
+
+/* Config Info Box */
+body.wp-admin .osmea-config-info,
+.osmea-config-wrap .osmea-config-info {
+    background: linear-gradient(135deg, var(--osmea-primary-light) 0%, #eff6ff 100%) !important;
+    border-left: 4px solid var(--osmea-primary) !important;
+    border-radius: var(--osmea-radius) !important;
+    padding: 20px 24px !important;
+    margin: 24px 0 !important;
+    box-shadow: var(--osmea-shadow-sm) !important;
+    transition: var(--osmea-transition) !important;
+}
+
+body.wp-admin .osmea-config-info:hover,
+.osmea-config-wrap .osmea-config-info:hover {
+    box-shadow: var(--osmea-shadow-md) !important;
+    transform: translateX(4px) !important;
+}
+
+.osmea-config-info h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: var(--osmea-gray-900);
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.osmea-config-info h3::before {
+    content: '🔌';
+    font-size: 20px;
+}
+
+.osmea-config-info code {
+    background: #ffffff;
+    padding: 8px 14px;
+    border-radius: var(--osmea-radius);
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-block;
+    margin: 8px 0;
+    border: 1px solid var(--osmea-gray-200);
+    color: var(--osmea-primary);
+    box-shadow: var(--osmea-shadow-sm);
+    transition: var(--osmea-transition);
+}
+
+.osmea-config-info code:hover {
+    background: var(--osmea-gray-50);
+    box-shadow: var(--osmea-shadow);
+    transform: translateY(-1px);
+}
+
+.osmea-config-info .description {
+    margin-top: 12px;
+    color: var(--osmea-gray-600);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Loading State */
+.osmea-json-editor.saving {
+    opacity: 0.7;
+    pointer-events: none;
+    position: relative;
+}
+
+.osmea-json-editor.saving::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: var(--osmea-radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%232563eb' fill-opacity='0.4'%3E%3Cpath d='M20 20c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10zm10 0c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10z'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 40px 40px;
+    animation: shimmer 1.5s infinite linear;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 40px 40px;
+    }
+}
+
+/* Success/Error Notices */
+.notice.notice-success.osmea-notice {
+    border-left-color: var(--osmea-success);
+    border-radius: var(--osmea-radius);
+    box-shadow: var(--osmea-shadow-sm);
+    padding: 16px 20px;
+    margin: 20px 0;
+}
+
+.notice.notice-error.osmea-notice {
+    border-left-color: var(--osmea-error);
+    border-radius: var(--osmea-radius);
+    box-shadow: var(--osmea-shadow-sm);
+    padding: 16px 20px;
+    margin: 20px 0;
+}
+
+/* Outer form-table wrapper - panel tables .osmea-tab-panel .form-table override */
+.osmea-config-wrap .form-table {
+    margin-top: 16px;
+}
+
+/* Guided UI – tabbar + form-table (UI/UX focused) */
+.osmea-config-ui {
+    margin-bottom: 28px;
+}
+
+.osmea-config-ui-inner {
+    background: #fff;
+    border: 1px solid var(--osmea-gray-200);
+    border-radius: var(--osmea-radius-lg);
+    box-shadow: var(--osmea-shadow-sm);
+    overflow: hidden;
+}
+
+
+.osmea-config-ui-description {
+    margin-bottom: 14px;
+    color: var(--osmea-gray-600);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Tabbar: sticky, compact, single row + horizontal scroll */
+.osmea-config-tabbar-wrap {
+    position: sticky;
+    top: 32px;
+    z-index: 10;
+    background: #fff;
+    padding: 6px 12px 0;
+    margin: -1px -1px 0 -1px;
+    border-bottom: 1px solid var(--osmea-gray-200);
+    max-height: 40px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+.osmea-config-tabbar {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 4px;
+    margin: 0;
+    padding: 2px 0 6px;
+    background: transparent;
+    border: none;
+    min-width: min-content;
+}
+
+.osmea-tab-item {
+    flex: 0 0 auto;
+    padding: 4px 10px;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.3;
+    color: var(--osmea-gray-700);
+    background: var(--osmea-gray-100);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: var(--osmea-transition);
+}
+
+.osmea-tab-item:hover {
+    color: var(--osmea-primary);
+    background: var(--osmea-gray-200);
+}
+
+.osmea-tab-item.active {
+    color: #fff;
+    background: var(--osmea-primary);
+    font-weight: 600;
+    box-shadow: var(--osmea-shadow-sm);
+}
+
+.osmea-tab-item.active:hover {
+    background: var(--osmea-primary-hover);
+    color: #fff;
+}
+
+.osmea-tab-item:focus-visible {
+    outline: 2px solid var(--osmea-primary);
+    outline-offset: 2px;
+}
+
+.osmea-config-tabbar-wrap::-webkit-scrollbar {
+    height: 6px;
+}
+
+.osmea-config-tabbar-wrap::-webkit-scrollbar-track {
+    background: var(--osmea-gray-100);
+    border-radius: 3px;
+}
+
+.osmea-config-tabbar-wrap::-webkit-scrollbar-thumb {
+    background: var(--osmea-gray-300);
+    border-radius: 3px;
+}
+
+.osmea-config-tabbar-wrap::-webkit-scrollbar-thumb:hover {
+    background: var(--osmea-gray-600);
+}
+
+/* Panels: ample space, rows easy to read */
+.osmea-config-ui-sections {
+    display: block;
+    padding: 0;
+    min-height: 160px;
+}
+
+/* Global search above tabbar */
+.osmea-config-search-wrap {
+    padding: 14px 16px 4px;
+    border-bottom: 1px solid var(--osmea-gray-200);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: #fff;
+}
+
+.osmea-config-search-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--osmea-gray-600);
+}
+
+.osmea-config-search-input {
+    max-width: 360px;
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--osmea-gray-300);
+    font-size: 13px;
+    line-height: 1.4;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.02);
+}
+
+.osmea-config-search-input:focus {
+    border-color: var(--osmea-primary);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+
+.osmea-tab-panel {
+    display: none;
+    background: #fff;
+    border: 1px solid var(--osmea-gray-200);
+    border-radius: var(--osmea-radius-lg);
+    padding: 0;
+    margin: 0;
+    box-shadow: var(--osmea-shadow-sm);
+    overflow: hidden;
+}
+
+.osmea-tab-panel[aria-hidden="false"] {
+    display: block;
+}
+
+/* Panel title: clear which tab */
+.osmea-panel-title-row,
+.osmea-tab-panel .osmea-panel-title-row {
+    padding: 18px 24px 14px;
+    border-bottom: 1px solid var(--osmea-gray-200);
+    background: linear-gradient(to bottom, var(--osmea-gray-50) 0%, #fff 100%);
+}
+
+.osmea-panel-title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--osmea-gray-800);
+    letter-spacing: -0.01em;
+}
+
+/* View sub-tabs (Views panel) */
+.osmea-view-subtabbar-wrap {
+    padding: 0 16px 12px;
+    border-bottom: 1px solid var(--osmea-gray-200);
+}
+
+.osmea-view-subtabbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 8px 0 0;
+}
+
+.osmea-view-subtab {
+    flex: 0 0 auto;
+    padding: 6px 12px;
+    font-size: 12px;
+    color: var(--osmea-gray-700);
+    background: var(--osmea-gray-100);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: var(--osmea-transition);
+}
+
+.osmea-view-subtab:hover {
+    color: var(--osmea-primary);
+    background: var(--osmea-gray-200);
+}
+
+.osmea-view-subtab.active {
+    color: #fff;
+    background: var(--osmea-primary);
+    font-weight: 600;
+}
+
+.osmea-view-panels {
+    padding: 0;
+}
+
+.osmea-view-panel {
+    padding: 0 16px 20px;
+}
+
+/* Accordion structure */
+.osmea-accordion-wrap {
+    padding: 12px 16px 24px;
+}
+
+.osmea-accordion-item {
+    border: 1px solid var(--osmea-gray-200);
+    border-radius: var(--osmea-radius);
+    margin-bottom: 10px;
+    overflow: hidden;
+    background: #fff;
+    transition: var(--osmea-transition);
+}
+
+.osmea-accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+.osmea-accordion-item.is-open {
+    box-shadow: var(--osmea-shadow-sm);
+}
+
+.osmea-accordion-trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--osmea-gray-800);
+    background: var(--osmea-gray-50);
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    transition: var(--osmea-transition);
+}
+
+.osmea-accordion-trigger:hover {
+    background: var(--osmea-gray-200);
+}
+
+.osmea-accordion-trigger::after {
+    content: '';
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid var(--osmea-gray-600);
+    transition: transform 0.2s ease;
+}
+
+.osmea-accordion-item.is-open .osmea-accordion-trigger::after {
+    transform: rotate(180deg);
+}
+
+.osmea-accordion-content {
+    border-top: 1px solid var(--osmea-gray-200);
+    background: #fff;
+}
+
+.osmea-accordion-content .form-table {
+    margin: 0 !important;
+}
+
+.osmea-accordion-content .form-table th,
+.osmea-accordion-content .form-table td {
+    padding: 12px 18px !important;
+}
+
+/* Section title within category (e.g. App Settings, API, WooCommerce) */
+.osmea-tab-section-header-row td {
+    padding: 18px 24px 8px;
+    border-bottom: none;
+    vertical-align: bottom;
+}
+
+.osmea-tab-section-header-row:first-of-type td {
+    padding-top: 8px;
+}
+
+.osmea-tab-section-header {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--osmea-gray-800);
+    padding: 8px 0 6px;
+    margin: 0;
+    border-bottom: 1px solid var(--osmea-gray-200);
+}
+
+.osmea-tab-section-header-row td {
+    background: #fff;
+}
+
+/* Group title: related fields together */
+.osmea-group-header-row td {
+    padding: 14px 24px 6px;
+    border-bottom: none;
+    vertical-align: bottom;
+}
+
+.osmea-group-header {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--osmea-gray-600);
+    padding: 4px 0;
+    margin: 0;
+}
+
+.osmea-group-header-row + tr th,
+.osmea-group-header-row + tr td {
+    padding-top: 18px;
+}
+
+/* Form-table: row-by-row zebra + hover for easier scanning */
+.osmea-tab-panel .form-table {
+    margin: 0;
+    border: none;
+    width: 100%;
+}
+
+.osmea-tab-panel .form-table tbody tr {
+    transition: background 0.15s ease;
+}
+
+.osmea-tab-panel .form-table tbody tr.osmea-field-row:nth-child(odd) {
+    background: #fff;
+}
+
+.osmea-tab-panel .form-table tbody tr.osmea-field-row:nth-child(even) {
+    background: var(--osmea-gray-50);
+}
+
+.osmea-tab-panel .form-table tbody tr.osmea-field-row:hover {
+    background: var(--osmea-primary-light);
+}
+
+.osmea-tab-panel .form-table tbody tr.osmea-field-row:hover td,
+.osmea-tab-panel .form-table tbody tr.osmea-field-row:hover th {
+    border-color: transparent;
+}
+
+.osmea-tab-panel .form-table th {
+    padding: 14px 20px 14px 24px;
+    width: 220px;
+    vertical-align: middle;
+    font-weight: 600;
+    color: var(--osmea-gray-800);
+    font-size: 14px;
+    border-bottom: 1px solid var(--osmea-gray-200);
+}
+
+.osmea-tab-panel .form-table td {
+    padding: 14px 24px 14px 16px;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--osmea-gray-200);
+}
+
+.osmea-tab-panel .form-table tbody tr:last-child th,
+.osmea-tab-panel .form-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.osmea-tab-panel .form-table input.regular-text,
+.osmea-tab-panel .form-table input[type="number"],
+.osmea-tab-panel .form-table .osmea-field-color-text {
+    width: 25em;
+    max-width: 100%;
+    padding: 8px 12px;
+    border-radius: var(--osmea-radius);
+    border: 1px solid var(--osmea-gray-300);
+    font-size: 14px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.osmea-tab-panel .form-table input[type="number"] {
+    width: 8em;
+}
+
+.osmea-tab-panel .form-table input.regular-text:focus,
+.osmea-tab-panel .form-table input[type="number"]:focus,
+.osmea-tab-panel .form-table .osmea-field-color-text:focus {
+    border-color: var(--osmea-primary);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+    outline: none;
+}
+
+.osmea-tab-panel .form-table select {
+    min-width: 14em;
+    padding: 8px 12px;
+    border-radius: var(--osmea-radius);
+    border: 1px solid var(--osmea-gray-300);
+    font-size: 14px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.osmea-tab-panel .form-table select:focus {
+    border-color: var(--osmea-primary);
+    outline: none;
+}
+
+.osmea-tab-panel .form-table label {
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.osmea-tab-panel .form-table .osmea-field-boolean {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--osmea-primary);
+}
+
+/* Color picker: compact, readable */
+.osmea-color-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.osmea-field-color-pick {
+    width: 44px;
+    height: 34px;
+    padding: 3px;
+    border: 1px solid var(--osmea-gray-300);
+    border-radius: var(--osmea-radius);
+    cursor: pointer;
+    flex-shrink: 0;
+    background: #fff;
+}
+
+.osmea-field-color-pick:hover {
+    border-color: var(--osmea-primary);
+}
+
+.osmea-field-color-pick::-webkit-color-swatch-wrapper { padding: 2px; }
+.osmea-field-color-pick::-webkit-color-swatch { border-radius: 4px; border: 1px solid var(--osmea-gray-300); }
+
+.osmea-field-color-text {
+    flex: 1;
+    min-width: 100px;
+    max-width: 12em;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+}
+
+/* Image URL fields: preview */
+.osmea-image-url-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.osmea-image-url-row .regular-text {
+    flex: 1;
+    min-width: 200px;
+}
+
+.osmea-image-preview-wrap {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    border: 1px solid var(--osmea-gray-200);
+    border-radius: var(--osmea-radius);
+    overflow: hidden;
+    background: var(--osmea-gray-50);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.osmea-image-preview {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.osmea-image-preview.osmea-image-preview-fail {
+    min-width: 24px;
+    min-height: 24px;
+    background: var(--osmea-gray-200);
+}
+
+.osmea-image-preview[src=""],
+.osmea-image-preview.osmea-image-preview-fail {
+    opacity: 0.35;
+}
+
+/* Clickable image preview: full-size popup */
+.osmea-image-preview-clickable {
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.osmea-image-preview-clickable:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.osmea-image-preview-clickable:focus {
+    outline: 2px solid var(--osmea-primary);
+    outline-offset: 2px;
+}
+
+/* Full-size image popup (lightbox) */
+.osmea-image-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.osmea-image-lightbox.is-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.osmea-image-lightbox-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    cursor: pointer;
+}
+
+.osmea-image-lightbox-content {
+    position: relative;
+    max-width: 90vw;
+    max-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+}
+
+.osmea-image-lightbox-img {
+    max-width: 100%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: var(--osmea-radius);
+    box-shadow: var(--osmea-shadow-xl);
+}
+
+.osmea-image-lightbox-close {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    font-size: 24px;
+    line-height: 1;
+    color: #fff;
+    background: var(--osmea-gray-800);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.osmea-image-lightbox-close:hover {
+    background: var(--osmea-error);
+    transform: scale(1.05);
+}
+
+/* Save area: clear separation from config card */
+.osmea-config-wrap .submit {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--osmea-gray-200);
+}
+
+/* Submit Button Enhancement */
+body.wp-admin .osmea-config-wrap .submit .button-primary,
+.osmea-config-wrap .submit .button-primary,
+.osmea-config-wrap form .submit input[type="submit"] {
+    background: linear-gradient(135deg, var(--osmea-primary) 0%, var(--osmea-primary-hover) 100%) !important;
+    border: none !important;
+    border-radius: var(--osmea-radius) !important;
+    padding: 12px 28px !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    box-shadow: var(--osmea-shadow) !important;
+    transition: var(--osmea-transition) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    color: #ffffff !important;
+    height: auto !important;
+    line-height: 1.5 !important;
+}
+
+body.wp-admin .osmea-config-wrap .submit .button-primary:hover,
+.osmea-config-wrap .submit .button-primary:hover,
+.osmea-config-wrap form .submit input[type="submit"]:hover {
+    background: linear-gradient(135deg, var(--osmea-primary-hover) 0%, #1e40af 100%) !important;
+    box-shadow: var(--osmea-shadow-lg) !important;
+    transform: translateY(-2px) !important;
+    color: #ffffff !important;
+}
+
+body.wp-admin .osmea-config-wrap .submit .button-primary:active,
+.osmea-config-wrap .submit .button-primary:active,
+.osmea-config-wrap form .submit input[type="submit"]:active {
+    transform: translateY(0) !important;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 782px) {
+    .osmea-config-wrap {
+        padding: 0 12px;
+    }
+
+    .osmea-config-layout {
+        flex-direction: column;
+    }
+
+    .osmea-config-footer {
+        width: 100%;
+    }
+
+    .osmea-config-actions {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+    }
+
+    .osmea-config-actions .button {
+        flex: 1 1 auto;
+        min-width: 120px;
+    }
+
+    .osmea-config-header {
+        padding: 20px;
+        margin: 16px 0;
+    }
+
+    .osmea-json-editor {
+        font-size: 13px;
+        min-height: 450px;
+        padding: 16px;
+    }
+
+    .osmea-config-info {
+        padding: 16px 20px;
+    }
+
+    .osmea-tab-panel .form-table th {
+        width: 140px;
+        padding: 12px 12px 12px 16px;
+    }
+    .osmea-tab-panel .form-table td {
+        padding: 12px 16px 12px 0;
+    }
+}
+
+/* Dark Mode Support (if WordPress admin is in dark mode) */
+@media (prefers-color-scheme: dark) {
+    .osmea-config-header {
+        background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+        border-color: #374151;
+        color: #f3f4f6;
+    }
+
+    .osmea-json-editor {
+        background: #1f2937;
+        border-color: #374151;
+        color: #f3f4f6;
+    }
+
+    .osmea-json-editor:focus {
+        background: #111827;
+        border-color: var(--osmea-primary);
+    }
+
+    .osmea-config-info {
+        background: linear-gradient(135deg, #1e3a5f 0%, #1e293b 100%);
+        color: #f3f4f6;
+    }
+
+    .osmea-config-info code {
+        background: #374151;
+        color: #60a5fa;
+        border-color: #4b5563;
+    }
+}
+
+/* Smooth scrollbar for textarea */
+.osmea-json-editor::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.osmea-json-editor::-webkit-scrollbar-track {
+    background: var(--osmea-gray-100);
+    border-radius: 6px;
+}
+
+.osmea-json-editor::-webkit-scrollbar-thumb {
+    background: var(--osmea-gray-300);
+    border-radius: 6px;
+    border: 2px solid var(--osmea-gray-100);
+}
+
+.osmea-json-editor::-webkit-scrollbar-thumb:hover {
+    background: var(--osmea-gray-400);
+}
+
+/* Print Styles */
+@media print {
+    .osmea-config-actions,
+    .osmea-config-info,
+    .submit {
+        display: none;
+    }
+
+    .osmea-json-editor {
+        border: 1px solid #ccc;
+        box-shadow: none;
+    }
+}
