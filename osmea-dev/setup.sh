@@ -65,5 +65,5 @@ info "Setup complete! 🎉 You're ready to start using the project! 🚀"
 info "Feel free to explore the examples provided and start building amazing things! 💡"
 
 # Author information
-echo -e "\n# Author: Gurkan Fikret Gunak (@gurkanfikretgunak)"  # Add author line
-echo -e "🌟 Check out the project repository at: https://github.com/masterfabric-mobile/osmea \nDon't forget to star the project if you find it useful! ⭐"  # Add repository link and encouragement
+echo -e "\n# Developer: Ahmed AlMureish (@almrysh308-lab)"
+echo -e "🌟 Check out the project repository at: https://github.com/almrysh308-lab/almureish_shop \nDon't forget to star the project if you find it useful! ⭐"

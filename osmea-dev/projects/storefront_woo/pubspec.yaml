@@ -1,7 +1,10 @@
 name: storefront_woo
-description: "المريش شوب - تطبيق متجر إلكتروني متكامل مبني بـ Flutter مع دعم كامل للغة العربية"
-publish_to: 'none' 
+description: "AlMureish Shop - A full-featured e-commerce app built with Flutter with full Arabic language support"
+publish_to: 'none'
 version: 1.0.0+10
+author: Ahmed AlMureish
+homepage: https://github.com/almrysh308-lab/almureish_shop
+repository: https://github.com/almrysh308-lab/almureish_shop.git
 
 environment:
   sdk: ^3.8.1

@@ -11,7 +11,7 @@
         "rtl": true
     },
     "api_configuration": {
-        "base_url": "https://api.masterfabric.co/woo",
+        "base_url": "https://متجرك.com/wp-json/wc",
         "timeout_seconds": 45,
         "retry_count": 3,
         "enable_logging": true
@@ -24,7 +24,7 @@
         "store_api_version": "v1",
         "admin_api_version": "v3",
         "wishlist_api_version": "v1",
-        "wishlist_namespace": "masterfabric-wishlist",
+        "wishlist_namespace": "almureish-wishlist",
         "verify_ssl": true,
         "query_string_auth": false,
         "products_per_page": 20,
@@ -171,7 +171,7 @@
         "style": "startup",
         "duration_milliseconds": 3000,
         "min_duration_milliseconds": 1500,
-        "logo_url": "https://masterfabric.store/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-21.55.23.jpeg",
+        "logo_url": "https://almureish.shop/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-21.55.23.jpeg",
         "background_color": "#FFFFFF",
         "logo_color": "#000000",
         "show_loading_indicator": true,
@@ -280,14 +280,14 @@
     },
     "about_configuration": {
         "style": "enterprise",
-        "title": "About MasterFabric",
+        "title": "About AlMureish",
         "description": "Platform-Based Application Development Studio",
-        "html_content": "<div style='padding: 24px; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;'><h1 style='color: #000000; font-size: 28px; font-weight: 600; margin-bottom: 16px;'>About MasterFabric</h1><p style='color: #333333; font-size: 16px; line-height: 1.6; margin-bottom: 16px;'>We are a team of mobile application development experts who excel in creating innovative solutions across multiple industries. Our expertise spans cross-platform development, seamless backend integrations, and enterprise-grade mobile solutions.</p><p style='color: #333333; font-size: 16px; line-height: 1.6; margin-bottom: 16px;'>We don't limit ourselves to specific sectors - instead, we embrace diverse challenges and deliver exceptional results in healthcare, fintech, e-commerce, education, and logistics.</p><h2 style='color: #000000; font-size: 22px; font-weight: 600; margin-top: 24px; margin-bottom: 12px;'>Our Expertise</h2><ul style='color: #333333; font-size: 16px; line-height: 1.8; padding-left: 24px;'><li>Cross-platform mobile development (Flutter, React Native)</li><li>Native iOS and Android development</li><li>Backend integration and API development</li><li>Enterprise-grade mobile solutions</li><li>UI/UX design and implementation</li><li>Cloud infrastructure and DevOps</li></ul><h2 style='color: #000000; font-size: 22px; font-weight: 600; margin-top: 24px; margin-bottom: 12px;'>Industries We Serve</h2><p style='color: #333333; font-size: 16px; line-height: 1.6;'>Healthcare, Fintech, E-commerce, Education, Logistics, and more.</p></div>",
+        "html_content": "<div style='padding: 24px; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;'><h1 style='color: #000000; font-size: 28px; font-weight: 600; margin-bottom: 16px;'>About AlMureish</h1><p style='color: #333333; font-size: 16px; line-height: 1.6; margin-bottom: 16px;'>We are a team of mobile application development experts who excel in creating innovative solutions across multiple industries. Our expertise spans cross-platform development, seamless backend integrations, and enterprise-grade mobile solutions.</p><p style='color: #333333; font-size: 16px; line-height: 1.6; margin-bottom: 16px;'>We don't limit ourselves to specific sectors - instead, we embrace diverse challenges and deliver exceptional results in healthcare, fintech, e-commerce, education, and logistics.</p><h2 style='color: #000000; font-size: 22px; font-weight: 600; margin-top: 24px; margin-bottom: 12px;'>Our Expertise</h2><ul style='color: #333333; font-size: 16px; line-height: 1.8; padding-left: 24px;'><li>Cross-platform mobile development (Flutter, React Native)</li><li>Native iOS and Android development</li><li>Backend integration and API development</li><li>Enterprise-grade mobile solutions</li><li>UI/UX design and implementation</li><li>Cloud infrastructure and DevOps</li></ul><h2 style='color: #000000; font-size: 22px; font-weight: 600; margin-top: 24px; margin-bottom: 12px;'>Industries We Serve</h2><p style='color: #333333; font-size: 16px; line-height: 1.6;'>Healthcare, Fintech, E-commerce, Education, Logistics, and more.</p></div>",
         "enable_fullscreen_web_view": true,
         "show_version": true,
         "show_company_info": true,
-        "company_name": "MasterFabric",
-        "copyright": "© 2025 MasterFabric Inc. All rights reserved.",
+        "company_name": "AlMureish",
+        "copyright": "© 2025 AlMureish Inc. All rights reserved.",
         "background_color": "#FFFFFF",
         "text_color": "#000000",
         "primary_color": "#000000",
@@ -303,10 +303,10 @@
         "style": "space",
         "title": "Contact Us",
         "description": "Get in touch with us",
-        "email": "info@masterfabric.co",
+        "email": "info@almureish.shop",
         "phone": "+1 (555) 123-4567",
         "address": "123 Innovation Street, Tech City, TC 12345",
-        "company_name": "MasterFabric",
+        "company_name": "AlMureish",
         "show_contact_form": true,
         "show_contact_info": true,
         "background_color": "#FFFFFF",
@@ -340,8 +340,8 @@
         },
         "items": [
             {
-                "question": "What is MasterFabric?",
-                "answer": "<p>MasterFabric is a platform-based application development studio that specializes in creating innovative mobile solutions across multiple industries.</p>",
+                "question": "What is AlMureish?",
+                "answer": "<p>AlMureish is a platform-based application development studio that specializes in creating innovative mobile solutions across multiple industries.</p>",
                 "expanded_by_default": false,
                 "category": null
             },
@@ -359,7 +359,7 @@
             },
             {
                 "question": "How can I contact you?",
-                "answer": "<p>You can reach us via email at info@masterfabric.co or through our contact form. We're always happy to discuss your project needs.</p>",
+                "answer": "<p>You can reach us via email at info@almureish.shop or through our contact form. We're always happy to discuss your project needs.</p>",
                 "expanded_by_default": false,
                 "category": null
             },
@@ -606,7 +606,7 @@
     "home_view": {
         "app_bar": {
             "title_source": "app_settings.app_name",
-            "fallback_title": "MasterFabric",
+            "fallback_title": "AlMureish",
             "backgroundColor": "#1E3A5F",
             "foregroundColor": "#FFFFFF",
             "titleColor": "#FFFFFF",
@@ -625,7 +625,7 @@
         "scrolling_banner": {
             "enabled": true,
             "order_id": 0,
-            "text": "MasterFabric Store is an open source project • Explore our code and contribute on GitHub",
+            "text": "AlMureish Store is an open source project • Explore our code and contribute on GitHub",
             "link": "https://github.com/masterfabric-mobile/osmea",
             "background_color": "#000000",
             "text_color": "#FFFFFF",
@@ -665,7 +665,7 @@
             },
             "items": [
                 {
-                    "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/banner-new.jpeg",
+                    "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/banner-new.jpeg",
                     "title": "Super Sale",
                     "subtitle": "Limited Time",
                     "text": "Up to 70% off on selected items",
@@ -675,7 +675,7 @@
                     "showText": true
                 },
                 {
-                    "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/banner2.png",
+                    "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/banner2.png",
                     "title": "Fashion Collection",
                     "subtitle": "Latest Styles",
                     "text": "Discover the newest fashion trends",
@@ -685,7 +685,7 @@
                     "showText": true
                 },
                 {
-                    "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/banner4.jpg",
+                    "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/banner4.jpg",
                     "title": "Premium Products",
                     "subtitle": "Best Sellers",
                     "text": "Shop our curated premium collection",
@@ -734,25 +734,25 @@
             },
             "items": [
                 {
-                    "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.09.17.jpeg",
+                    "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.09.17.jpeg",
                     "title": "Fashion & Apparel",
                     "subtitle": "New Collection",
                     "category_id": 1
                 },
                 {
-                    "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.30.43.jpeg",
+                    "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.30.43.jpeg",
                     "title": "Winter Is Coming",
                     "subtitle": "Best Deals",
                     "category_id": 2
                 },
                 {
-                    "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.15.51.jpeg",
+                    "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.15.51.jpeg",
                     "title": "A Premium Workspace",
                     "subtitle": "Special Offers",
                     "category_id": 3
                 },
                 {
-                    "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.23.29.jpeg",
+                    "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-16-at-22.23.29.jpeg",
                     "title": "MF Drinkware",
                     "subtitle": "Great Prices",
                     "category_id": 4
@@ -913,29 +913,29 @@
                 {
                     "id": 1,
                     "name": "MF Accessories",
-                    "logo_url": "https://masterfabric.store/wp-content/uploads/2026/01/accessories.jpeg",
-                    "image_url": "https://masterfabric.store/wp-content/uploads/2026/01/accessories.jpeg",
+                    "logo_url": "https://almureish.shop/wp-content/uploads/2026/01/accessories.jpeg",
+                    "image_url": "https://almureish.shop/wp-content/uploads/2026/01/accessories.jpeg",
                     "route": "/products?brand=1"
                 },
                 {
                     "id": 2,
                     "name": "MF Apparel",
-                    "logo_url": "https://masterfabric.store/wp-content/uploads/2026/01/apparel.jpeg",
-                    "image_url": "https://masterfabric.store/wp-content/uploads/2026/01/apparel.jpeg",
+                    "logo_url": "https://almureish.shop/wp-content/uploads/2026/01/apparel.jpeg",
+                    "image_url": "https://almureish.shop/wp-content/uploads/2026/01/apparel.jpeg",
                     "route": "/products?brand=2"
                 },
                 {
                     "id": 3,
                     "name": "MF Lifestyle",
-                    "logo_url": "https://masterfabric.store/wp-content/uploads/2026/01/lifestyle.jpeg",
-                    "image_url": "https://masterfabric.store/wp-content/uploads/2026/01/lifestyle.jpeg",
+                    "logo_url": "https://almureish.shop/wp-content/uploads/2026/01/lifestyle.jpeg",
+                    "image_url": "https://almureish.shop/wp-content/uploads/2026/01/lifestyle.jpeg",
                     "route": "/products?brand=3"
                 },
                 {
                     "id": 4,
                     "name": "MF Stationery",
-                    "logo_url": "https://masterfabric.store/wp-content/uploads/2026/01/stationery.jpeg",
-                    "image_url": "https://masterfabric.store/wp-content/uploads/2026/01/stationery.jpeg",
+                    "logo_url": "https://almureish.shop/wp-content/uploads/2026/01/stationery.jpeg",
+                    "image_url": "https://almureish.shop/wp-content/uploads/2026/01/stationery.jpeg",
                     "route": "/products?brand=4"
                 }
             ],
@@ -962,7 +962,7 @@
         },
         "bottom_foreground_banner": {
             "enabled": true,
-            "imageUrl": "https://masterfabric.store/wp-content/uploads/2026/01/bg.jpeg",
+            "imageUrl": "https://almureish.shop/wp-content/uploads/2026/01/bg.jpeg",
             "title": "Limited Time Offer",
             "description": "Get up to 60% off on selected items",
             "height": 60,

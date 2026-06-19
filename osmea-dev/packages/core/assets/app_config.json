@@ -8,7 +8,7 @@
         "maintenance_mode": false
     },
     "api_configuration": {
-        "base_url": "https://api.masterfabric.co/",
+        "base_url": "https://api.almureish.shop/",
         "timeout_seconds": 30,
         "retry_count": 3,
         "enable_logging": false
@@ -85,7 +85,7 @@
         "style": "startup",
         "duration_milliseconds": 2500,
         "min_duration_milliseconds": 1000,
-        "logo_url": "https://github.com/masterfabric-mobile/osmea/blob/dev/projects/components_app/assets/images/osmea_logo_black.png",
+        "logo_url": "https://github.com/almrysh308-lab/almureish_shop/blob/dev/projects/components_app/assets/images/osmea_logo_black.png",
         "background_color": "#FFFFFF",
         "show_loading_indicator": true,
         "loading_indicator_color": "#2196F3",
@@ -136,7 +136,7 @@
         "secondary_color": "#FFC107",
         "pages": [
             {
-                "title": "Welcome to OSMEA",
+                "title": "Welcome to AlMureish Shop",
                 "description": "Build amazing applications with modern Flutter components.",
                 "icon_path": null,
                 "image_path": null,
@@ -159,7 +159,7 @@
             },
             {
                 "title": "Get Started Now!",
-                "description": "You're ready to discover the power of OSMEA UI Kit.",
+                "description": "You're ready to discover the power of AlMureish Shop UI Kit.",
                 "icon_path": null,
                 "image_path": null,
                 "background_color": "#F0FDF4",
@@ -180,7 +180,7 @@
             "horizontal_padding": 50
         },
         "sign_in": {
-            "app_name": "OSMEA",
+            "app_name": "AlMureish Shop",
             "tab_sign_in": "Sign In",
             "tab_sign_up": "Sign Up",
             "email_label": "Email",
@@ -192,12 +192,12 @@
             "forgot_password_label": "Forgot Password?",
             "sign_in_button": "Continue",
             "sign_in_button_loading": "Signing in...",
-            "logo_url": "https://github.com/masterfabric-mobile/osmea/blob/dev/projects/api_explorer/assets/images/osmea_logo_white.png?raw=true",
+            "logo_url": "https://github.com/almrysh308-lab/almureish_shop/blob/dev/projects/api_explorer/assets/images/osmea_logo_white.png?raw=true",
             "logo_width": 120,
             "logo_height": 120
         },
         "sign_up": {
-            "app_name": "OSMEA",
+            "app_name": "AlMureish Shop",
             "tab_sign_in": "Sign In",
             "tab_sign_up": "Sign Up",
             "email_label": "Email",
@@ -211,7 +211,7 @@
             "terms_label": "I have read and accept the Terms of Service",
             "sign_up_button": "Create Account",
             "sign_up_button_loading": "Creating account...",
-            "logo_url": "https://github.com/masterfabric-mobile/osmea/blob/dev/projects/api_explorer/assets/images/osmea_logo_white.png?raw=true",
+            "logo_url": "https://github.com/almrysh308-lab/almureish_shop/blob/dev/projects/api_explorer/assets/images/osmea_logo_white.png?raw=true",
             "logo_width": 120,
             "logo_height": 120,
             "checklists": [
@@ -249,7 +249,7 @@
             "youtube": "https://youtube.com/@",
             "tiktok": "https://tiktok.com/@",
             "snapchat": "https://snapchat.com/add/",
-            "github": "https://github.com/masterfabric-mobile/osmea",
+            "github": "https://github.com/almrysh308-lab/almureish_shop",
             "reddit": "https://reddit.com/u/",
             "pinterest": "https://pinterest.com/",
             "telegram": "https://t.me/",
@@ -273,19 +273,19 @@
             "waze": "waze://"
         },
         "website_urls": {
-            "main": "https://masterfabric.co/",
-            "osmea": "https://github.com/masterfabric-mobile/osmea",
-            "documentation": "https://github.com/masterfabric-mobile/osmea/tree/dev/docs"
+            "main": "https://almureish.shop/",
+            "osmea": "https://github.com/almrysh308-lab/almureish_shop",
+            "documentation": "https://github.com/almrysh308-lab/almureish_shop/tree/dev/docs"
         },
         "default_values": {
             "phone_number": "+90 5xx xxx xxxx",
-            "email": "info@masterfabric.co",
+            "email": "info@almureish.shop",
             "latitude": "41.0082",
             "longitude": "28.9784",
             "address": "Istanbul, Turkey",
             "search_query": "Flutter Development",
             "username": "masterfabric",
-            "url": "https://masterfabric.co"
+            "url": "https://almureish.shop"
         }
     },
     "loading_configuration": {
@@ -364,7 +364,7 @@
         "animation_duration": 400,
         "primary_color": "#EF4444",
         "secondary_color": "#F59E0B",
-        "support_email": "support@masterfabric.co",
+        "support_email": "support@almureish.shop",
         "support_phone": "+90 5xx xxxx xxxx",
         "common_under_message": "These warnings are displayed to users for general information purposes.",
         "dev_warning_message": "This screen is for development purposes only.",

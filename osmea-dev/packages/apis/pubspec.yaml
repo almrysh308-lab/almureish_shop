@@ -41,7 +41,7 @@ dependencies:
   # Using `path` avoids version solving conflicts in local development.
   core:
     git:
-      url: https://github.com/masterfabric-mobile/osmea.git
+      url: https://github.com/almrysh308-lab/almureish_shop.git
       ref: dev
       path: packages/core
 
